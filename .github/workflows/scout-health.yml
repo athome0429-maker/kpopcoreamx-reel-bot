@@ -2,7 +2,7 @@ name: Scout Health Check
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 1,7,13,19 * * *'
+    - cron: '45 1,7,13,19 * * *'
 permissions:
   contents: read
 jobs:
