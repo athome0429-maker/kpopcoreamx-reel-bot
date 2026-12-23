@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
   "mexico_date": "2026-12-23",
-  "last_updated_at": "2026-12-23T17:40:54+09:00",
+  "last_updated_at": "2026-12-23T21:55:46+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "Recovery research: no qualified breaking candidate; historical candidates retained, not revalidated. No render. No strategy changes.",
+  "selection_note": "No qualified breaking candidate; prior history retained. No render or strategy changes.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -20,11 +20,12 @@
       "share_reason": "No verified new actionable or viral signal",
       "follow_reason": "No verified new follow-up trigger",
       "source_urls": [
-        "https://lamaraka.com.mx/evento/suho-en-la-cdmx-2026-kpop-chronicle-live"
+        "https://lamaraka.com.mx/evento/suho-en-la-cdmx-2026-kpop-chronicle-live",
+        "https://www.passline.com/venue/la-maraka"
       ],
-      "source_conflict": "2026-10-10 10:00 KST review: promoter TRECE ENTERTAINMENT Oct 8 post is quoted in Publimetro with 15:00 CDMX sale, other press reported 17:00. No independently retrievable SUHO event detail page on Passline; Passline La Maraka venue listing and La Maraka's own ticket catalog currently do not show SUHO. Media mention W+ Entertainment official tour poster, but original usable verified poster image URL was not retrieved. Dates are broadly reported; direct purchase guidance, inventory, prices and render visual asset remain unverified. No ticket CTA or production.",
-      "verified_at": "2026-12-23T17:40:54+09:00",
-      "last_checked_at": "2026-10-13T04:05:46.577+09:00"
+      "source_conflict": "Venue and ticketing venue listing confirm Dec 22/23 at 20:00 CDMX; no new announcement, inventory or production asset verified.",
+      "verified_at": "2026-12-23T21:55:46+09:00",
+      "last_checked_at": "2026-12-23T21:55:46+09:00"
     },
     {
       "news_id": "XG-CDMX-CANCELLED-REFUND-20261007",
@@ -252,7 +253,7 @@
       "engine": "NEWS",
       "estimated_score": 76,
       "score_type": "PROVISIONAL",
-      "status": "HOLD_BELOW_FLOOR_OLD_ANNOUNCEMENT",
+      "status": "ARCHIVED_PRIOR_RUN_NOT_REVALIDATED",
       "source_urls": [
         "https://weverse.io/txt/notice/41802?hl=es"
       ],
@@ -268,7 +269,7 @@
       "engine": "NEWS",
       "estimated_score": 70,
       "score_type": "PROVISIONAL",
-      "status": "HOLD_BELOW_FLOOR_STALE",
+      "status": "ARCHIVED_PRIOR_RUN_NOT_REVALIDATED",
       "source_urls": [
         "https://ygfamily.com/ko/artists/babymonster/notice/261"
       ],
@@ -284,14 +285,15 @@
       "engine": "VIRAL",
       "estimated_score": null,
       "score_type": "UNSCORED_UNVERIFIED",
-      "status": "HOLD_ORIGINAL_AND_VELOCITY_UNVERIFIED",
+      "status": "HOLD_PRIMARY_CLIP_VELOCITY_UNVERIFIED",
       "source_urls": [
         "https://www.sotwe.com/hashtag/Suho"
       ],
       "verified_at": "2026-12-23T17:40:54+09:00",
       "mexico_relevance_reason": "Fan account lead only; primary clip not verified",
       "share_reason": "No verified new actionable or viral signal",
-      "follow_reason": "No verified new follow-up trigger"
+      "follow_reason": "No verified new follow-up trigger",
+      "last_checked_at": "2026-12-23T21:55:46+09:00"
     },
     {
       "news_id": "SUHO-SCOUPS-FIRST-SNOW-20261223",
@@ -307,16 +309,35 @@
       "verified_at": "2026-12-23T17:40:54+09:00",
       "mexico_relevance_reason": "Fan account lead only; primary clip not verified",
       "share_reason": "No verified new actionable or viral signal",
-      "follow_reason": "No verified new follow-up trigger"
+      "follow_reason": "No verified new follow-up trigger",
+      "last_checked_at": "2026-12-23T21:55:46+09:00"
+    },
+    {
+      "news_id": "SBS-GAYO-30TH-20261224-25",
+      "artist": "Multiple artists",
+      "headline_ko": "SBS 가요대전 12월 24·25일 방송 및 특별무대",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_QUALITY_GATE",
+      "status": "HOLD_OLD_ANNOUNCEMENT_MEXICO_ACCESS_UNVERIFIED",
+      "source_urls": [
+        "https://ent.sbs.co.kr/news/article.do?article_id=E10010326109",
+        "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do"
+      ],
+      "verified_at": "2026-12-23T21:55:46+09:00",
+      "last_checked_at": "2026-12-23T21:55:46+09:00",
+      "mexico_relevance_reason": "CDMX Dec 24 01:30 and Dec 25 02:30; Mexico viewing access not verified",
+      "share_reason": "Schedule useful but announced Dec 18",
+      "follow_reason": "Potential follow-up on actual performances"
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-23T17:40:54+09:00",
+    "run_at_kst": "2026-12-23T21:55:46+09:00",
     "run_type": "RECOVERY_RESEARCH",
     "mexico_date": "2026-12-23",
-    "candidate_count": 5,
-    "total_screened_this_run": 5,
-    "new_candidates_added": 4,
+    "candidate_count": 4,
+    "total_screened_this_run": 4,
+    "new_candidates_added": 1,
     "candidate_outcomes": [
       {
         "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -325,37 +346,31 @@
         "status": "HOLD_BELOW_FLOOR_NO_NEW_ANNOUNCEMENT_ASSET_UNVERIFIED"
       },
       {
-        "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
-        "engine": "NEWS",
-        "score": 76,
-        "status": "HOLD_BELOW_FLOOR_OLD_ANNOUNCEMENT"
-      },
-      {
-        "news_id": "BABYMONSTER-CDMX-TOUR-20261211",
-        "engine": "NEWS",
-        "score": 70,
-        "status": "HOLD_BELOW_FLOOR_STALE"
-      },
-      {
         "news_id": "SUHO-CDMX-OYE-MI-AMOR-20261222",
         "engine": "VIRAL",
         "score": null,
-        "status": "HOLD_ORIGINAL_AND_VELOCITY_UNVERIFIED"
+        "status": "HOLD_PRIMARY_CLIP_VELOCITY_UNVERIFIED"
       },
       {
         "news_id": "SUHO-SCOUPS-FIRST-SNOW-20261223",
         "engine": "VIRAL",
         "score": null,
         "status": "HOLD_PRIMARY_CLIP_VELOCITY_UNVERIFIED"
+      },
+      {
+        "news_id": "SBS-GAYO-30TH-20261224-25",
+        "engine": "NEWS",
+        "score": null,
+        "status": "HOLD_OLD_ANNOUNCEMENT_MEXICO_ACCESS_UNVERIFIED"
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "SUHO official venue confirms existing schedule, no new announcement or verified assets; other NEWS stale; VIRAL original and velocity unverified; no >=96 breaking candidate outside selection slot.",
+    "no_render_reason": "SUHO existing schedule only; SBS Dec 18 announcement and Mexico viewing access unverified; two viral leads lack primary clip and velocity. No verified breaking candidate >=96.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "No verified breaking candidate or primary viral clip with current velocity."
+    "blocker": "New actionable first-party news or primary viral clip with current velocity not verified."
   }
 }
