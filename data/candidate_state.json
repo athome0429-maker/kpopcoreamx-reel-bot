@@ -1,31 +1,30 @@
 {
   "schema_version": "3.2-recovery",
-  "mexico_date": "2026-12-23",
-  "last_updated_at": "2026-12-24T09:56:51+09:00",
+  "mexico_date": "2026-12-24",
+  "last_updated_at": "2026-12-25T04:03:38+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "Final-selection slot: fresh Lee Know official timetable screened, no candidate passes all gates; prior history retained.",
+  "selection_note": "Research slot: official SBS clips found; no verified velocity/reuse or Mexico stream access; no render.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
       "artist": "SUHO (EXO)",
-      "headline_ko": "12월 23일 CDMX 팬콘 20시 공식 공연장 확인",
+      "headline_ko": "멕시코 팬콘 12월 22~23일",
       "engine": "NEWS",
-      "estimated_score": 82,
-      "score_type": "PROVISIONAL",
-      "status": "HOLD_BELOW_FLOOR_NO_NEW_ANNOUNCEMENT_ASSET_UNVERIFIED",
-      "winning_hook": "EXO-L MÉXICO: ¿SUHO EN CDMX?",
-      "mexico_relevance_reason": "Mexico event or ticket information",
-      "share_reason": "No verified new actionable or viral signal",
-      "follow_reason": "No verified new follow-up trigger",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_EVENT_ENDED_NO_NEW_ANNOUNCEMENT",
+      "winning_hook": null,
+      "mexico_relevance_reason": "Mexico local time or event relevance",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
       "source_urls": [
-        "https://lamaraka.com.mx/evento/suho-en-la-cdmx-2026-kpop-chronicle-live",
-        "https://www.passline.com/venue/la-maraka"
+        "https://lamaraka.com.mx/evento/suho-en-la-cdmx-2026-kpop-chronicle-live"
       ],
-      "source_conflict": "Official venue confirms Dec 22/23 20:00 CDMX; no new announcement or verified production asset.",
-      "verified_at": "2026-12-24T09:56:51+09:00",
-      "last_checked_at": "2026-12-24T09:56:51+09:00"
+      "source_conflict": "Official venue confirms dates; no new actionable announcement.",
+      "verified_at": "2026-12-25T04:03:38+09:00",
+      "last_checked_at": "2026-12-25T04:03:38+09:00"
     },
     {
       "news_id": "XG-CDMX-CANCELLED-REFUND-20261007",
@@ -248,19 +247,22 @@
     },
     {
       "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
-      "artist": "TXT / BOYNEXTDOOR",
-      "headline_ko": "CDMX 팝업 12월 18일~1월 3일",
+      "artist": "HYBE",
+      "headline_ko": "멕시코 팝업 12월 25일 휴점",
       "engine": "NEWS",
-      "estimated_score": 76,
-      "score_type": "PROVISIONAL",
-      "status": "ARCHIVED_PRIOR_RUN_NOT_REVALIDATED",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_OLD_ANNOUNCEMENT",
       "source_urls": [
         "https://weverse.io/txt/notice/41802?hl=es"
       ],
-      "verified_at": "2026-12-23T17:40:54+09:00",
-      "mexico_relevance_reason": "Mexico event or ticket information",
-      "share_reason": "No verified new actionable or viral signal",
-      "follow_reason": "No verified new follow-up trigger"
+      "verified_at": "2026-12-25T04:03:38+09:00",
+      "mexico_relevance_reason": "Mexico local time or event relevance",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "winning_hook": null,
+      "source_conflict": "Official closure Dec 25, reopening Dec 26; existing notice, not fresh announcement.",
+      "last_checked_at": "2026-12-25T04:03:38+09:00"
     },
     {
       "news_id": "BABYMONSTER-CDMX-TOUR-20261211",
@@ -315,22 +317,23 @@
     },
     {
       "news_id": "SBS-GAYO-30TH-20261224-25",
-      "artist": "Multiple artists",
-      "headline_ko": "SBS 가요대전 12월 24·25일 방송 및 특별무대",
+      "artist": "SBS / JISOO / Stray Kids",
+      "headline_ko": "가요대전 2일차 12월 25일 17:30 KST",
       "engine": "NEWS",
       "estimated_score": null,
-      "score_type": "UNSCORED_QUALITY_GATE",
-      "status": "HOLD_OLD_ANNOUNCEMENT_MEXICO_ACCESS_UNVERIFIED",
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_MEXICO_ACCESS_UNVERIFIED",
       "source_urls": [
-        "https://ent.sbs.co.kr/news/article.do?article_id=E10010326109",
-        "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
-        "https://www.kpopguidebook.com/2026/11/sbs-gayo-daejeon-2026-horario-mexico.html"
+        "https://news.sbs.co.kr/amp/news.amp?news_id=N1008908256",
+        "https://www.video.unext.jp/po2/2026sbsgayodaejeon"
       ],
-      "verified_at": "2026-12-24T09:56:51+09:00",
-      "last_checked_at": "2026-12-24T09:56:51+09:00",
-      "mexico_relevance_reason": "Official SBS schedule confirmed; secondary report suggests paid ALL ACCESS stream but Mexico availability and primary membership notice not verified.",
-      "share_reason": "Schedule useful but announced Dec 18",
-      "follow_reason": "Potential follow-up on actual performances"
+      "verified_at": "2026-12-25T04:03:38+09:00",
+      "last_checked_at": "2026-12-25T04:03:38+09:00",
+      "mexico_relevance_reason": "Mexico local time or event relevance",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "winning_hook": null,
+      "source_conflict": "Official broadcast 17:30 KST = 02:30 CDMX; Mexico viewing access not verified."
     },
     {
       "news_id": "LEEKNOW-KNOW-TIMETABLE-20261223",
@@ -365,54 +368,93 @@
       "mexico_relevance_reason": "Mexico-specific relevance not verified.",
       "share_reason": "Primary clip and velocity unverified.",
       "follow_reason": "No verified Mexico follow-up."
+    },
+    {
+      "news_id": "ENHYPEN-SBS-GAYO-D1-20261224",
+      "artist": "ENHYPEN",
+      "headline_ko": "가요대전 I Want You + Bloody Paradise",
+      "engine": "VIRAL",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED",
+      "winning_hook": null,
+      "mexico_relevance_reason": "Mexican fandom interest plausible, local engagement unverified",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=-GpBhGwZ6CM",
+        "https://programs.sbs.co.kr/enter/2026sbsgayo/clip/90855/OC485213310"
+      ],
+      "source_conflict": "Official SBS upload search snapshot 2877 views, 615 likes; no comparable time series or Mexico-specific engagement; reuse not validated.",
+      "verified_at": "2026-12-25T04:03:38+09:00",
+      "last_checked_at": "2026-12-25T04:03:38+09:00"
+    },
+    {
+      "news_id": "TXT-SBS-GAYO-D1-20261224",
+      "artist": "TXT",
+      "headline_ko": "가요대전 Touch the Sky + Sweetest Escape + Angel Bite",
+      "engine": "VIRAL",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED",
+      "winning_hook": null,
+      "mexico_relevance_reason": "Mexican fandom interest plausible, local engagement unverified",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=GAo2kAtWCmE"
+      ],
+      "source_conflict": "Official SBS upload search snapshot 869 views, 139 likes; no comparable velocity or Mexico-specific engagement; reuse not validated.",
+      "verified_at": "2026-12-25T04:03:38+09:00",
+      "last_checked_at": "2026-12-25T04:03:38+09:00"
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-24T09:56:51+09:00",
-    "run_type": "RECOVERY_FINAL_SELECTION",
-    "mexico_date": "2026-12-23",
+    "run_at_kst": "2026-12-25T04:03:38+09:00",
+    "run_type": "RECOVERY_RESEARCH",
+    "mexico_date": "2026-12-24",
     "candidate_count": 5,
     "total_screened_this_run": 5,
     "new_candidates_added": 2,
     "candidate_outcomes": [
       {
-        "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
-        "engine": "NEWS",
-        "score": 82,
-        "status": "HOLD_BELOW_FLOOR_NO_NEW_ANNOUNCEMENT_ASSET_UNVERIFIED"
-      },
-      {
-        "news_id": "SUHO-CDMX-OYE-MI-AMOR-20261222",
+        "news_id": "ENHYPEN-SBS-GAYO-D1-20261224",
         "engine": "VIRAL",
         "score": null,
-        "status": "HOLD_PRIMARY_CLIP_VELOCITY_UNVERIFIED"
+        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED"
+      },
+      {
+        "news_id": "TXT-SBS-GAYO-D1-20261224",
+        "engine": "VIRAL",
+        "score": null,
+        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED"
       },
       {
         "news_id": "SBS-GAYO-30TH-20261224-25",
         "engine": "NEWS",
         "score": null,
-        "status": "HOLD_OLD_ANNOUNCEMENT_MEXICO_ACCESS_UNVERIFIED"
+        "status": "HOLD_MEXICO_ACCESS_UNVERIFIED"
       },
       {
-        "news_id": "LEEKNOW-KNOW-TIMETABLE-20261223",
+        "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
         "engine": "NEWS",
-        "score": 81,
-        "status": "HOLD_BELOW_FLOOR_MEXICO_UTILITY_LIMITED"
+        "score": null,
+        "status": "HOLD_OLD_ANNOUNCEMENT"
       },
       {
-        "news_id": "BTS-TIKTOK-CONTROVERSY-20261223",
-        "engine": "VIRAL",
+        "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
+        "engine": "NEWS",
         "score": null,
-        "status": "HOLD_PRIMARY_CLIP_VELOCITY_UNVERIFIED"
+        "status": "HOLD_EVENT_ENDED_NO_NEW_ANNOUNCEMENT"
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "Lee Know official Dec 23 timetable is fresh but provisional 81 below NEWS 84, Mexico preorder utility unverified; SUHO schedule lacks new announcement; SUHO D2 fan repost and BTS TikTok report lack verified original clip and velocity; SBS schedule confirmed but Mexico paid stream access not confirmed first-party. No qualifying validated assets.",
+    "no_render_reason": "Official ENHYPEN and TXT clips verified, but comparable velocity and reuse not verified; SBS day 2 Mexico access unverified; HYBE closure is existing notice and SUHO event ended.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Verify Mexico-specific actionable update or original viral clip and current velocity, then validate assets."
+    "blocker": "Verify comparable viral velocity and usable source or first-party Mexico viewing access."
   }
 }
