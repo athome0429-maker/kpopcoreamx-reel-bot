@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
   "mexico_date": "2026-12-25",
-  "last_updated_at": "2026-12-25T15:57:04+09:00",
+  "last_updated_at": "2026-12-25T21:58:14+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "Research slot; no verified breaking candidate or current viral velocity.",
+  "selection_note": "Research slot; official BTS episode confirmed, but no verified exceptional breaking or clip velocity gate.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -419,36 +419,77 @@
       "source_urls": [
         "https://weverse.io/seventeen/notice/42009"
       ],
-      "last_checked_at": "2026-12-25T15:57:04+09:00",
-      "mexico_relevance_reason": "Official release 18:00 KST / 03:00 CDMX; Mexico-specific availability and exceptional urgency not established.",
+      "last_checked_at": "2026-12-25T21:58:14+09:00",
+      "mexico_relevance_reason": "Official release announcement confirmed; Mexico-specific availability and exceptional urgency not established.",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
       "winning_hook": null,
-      "source_conflict": "Official release 18:00 KST / 03:00 CDMX; Mexico-specific availability and exceptional urgency not established.",
-      "verified_at": "2026-12-25T15:57:04+09:00"
+      "source_conflict": "Official release announcement confirmed; Mexico-specific availability and exceptional urgency not established.",
+      "verified_at": "2026-12-25T21:58:14+09:00"
     },
     {
       "news_id": "BTS-KAKA-RUN-20261225",
       "artist": "BTS",
-      "headline_ko": "카카 출연 Run BTS 상파울루 편",
+      "headline_ko": "카카 출연 Run BTS 상파울루 본편 공개",
       "engine": "NEWS",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_PRIMARY_AND_FRESHNESS_GATE",
+      "status": "HOLD_BREAKING_GATE",
       "source_urls": [
-        "https://www.excelsior.com.mx/espectaculos/bts-ficha-kaka-como-invitado-especial-run-bts-2-0-cuando-y-que-hora-ver-episodio",
-        "https://news.sbs.co.kr/english/article.do?news_id=N1008904780"
+        "https://www.youtube.com/watch?v=eAVGR5zzfyo",
+        "https://www.excelsior.com.mx/espectaculos/bts-ficha-kaka-como-invitado-especial-run-bts-2-0-cuando-y-que-hora-ver-episodio"
       ],
-      "last_checked_at": "2026-12-25T15:57:04+09:00",
-      "mexico_relevance_reason": "CDMX 05:00 release reported; announcement Dec 21–22; direct official episode not verified.",
+      "last_checked_at": "2026-12-25T21:58:14+09:00",
+      "mexico_relevance_reason": "Official BANGTANTV episode dated Dec 25; snapshot 175408 views, 42801 likes; CDMX 05:00 scheduled release. Not a verified 96-point breaking event; specific short clip, repeated velocity and usable assets unverified.",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
       "winning_hook": null,
-      "source_conflict": "CDMX 05:00 release reported; announcement Dec 21–22; direct official episode not verified."
+      "source_conflict": "Official BANGTANTV episode dated Dec 25; snapshot 175408 views, 42801 likes; CDMX 05:00 scheduled release. Not a verified 96-point breaking event; specific short clip, repeated velocity and usable assets unverified.",
+      "verified_at": "2026-12-25T21:58:14+09:00"
+    },
+    {
+      "news_id": "SKZ-SBS-GAYO-D2-20261225",
+      "artist": "Stray Kids",
+      "headline_ko": "가요대전 2일차",
+      "engine": "VIRAL",
+      "status": "HOLD_CLIP_VELOCITY_UNVERIFIED",
+      "source_urls": [
+        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908256",
+        "https://www.starnewskorea.com/en/pop-culture/2026/12/25/2026122515574576564"
+      ],
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "winning_hook": null,
+      "mexico_relevance_reason": "Broadcaster lineup and red carpet confirmed; specific official performance clip and current velocity unverified.",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "source_conflict": "Broadcaster lineup and red carpet confirmed; specific official performance clip and current velocity unverified.",
+      "verified_at": "2026-12-25T21:58:14+09:00",
+      "last_checked_at": "2026-12-25T21:58:14+09:00"
+    },
+    {
+      "news_id": "JISOO-SBS-GAYO-D2-20261225",
+      "artist": "BLACKPINK / JISOO",
+      "headline_ko": "가요대전 2일차 지수",
+      "engine": "VIRAL",
+      "status": "HOLD_CLIP_VELOCITY_UNVERIFIED",
+      "source_urls": [
+        "https://sbsstar.net/article/N1008908256/sbs-gayo-daejeon-kicks-off-today-at-kintex-with-historic-first-two-day-live-broadcast-for-30th-anniversary",
+        "https://www.soompi.com/article/1900423wpp/stars-celebrate-christmas-on-the-red-carpet-at-2026-sbs-gayo-daejeon-day-2"
+      ],
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "winning_hook": null,
+      "mexico_relevance_reason": "Broadcaster lineup and red carpet confirmed; specific clip and current velocity unverified.",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "source_conflict": "Broadcaster lineup and red carpet confirmed; specific clip and current velocity unverified.",
+      "verified_at": "2026-12-25T21:58:14+09:00",
+      "last_checked_at": "2026-12-25T21:58:14+09:00"
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-25T15:57:04+09:00",
+    "run_at_kst": "2026-12-25T21:58:14+09:00",
     "run_type": "RECOVERY_RESEARCH",
     "mexico_date": "2026-12-25",
     "candidate_count": 4,
@@ -456,37 +497,37 @@
     "new_candidates_added": 2,
     "candidate_outcomes": [
       {
+        "news_id": "BTS-KAKA-RUN-20261225",
+        "engine": "NEWS",
+        "score": null,
+        "status": "HOLD_BREAKING_GATE"
+      },
+      {
         "news_id": "HOSHI-TTEOKBOKKI-20261225",
         "engine": "NEWS",
         "score": null,
         "status": "HOLD_MEXICO_UTILITY_AND_BREAKING_GATE"
       },
       {
-        "news_id": "BTS-KAKA-RUN-20261225",
-        "engine": "NEWS",
-        "score": null,
-        "status": "HOLD_PRIMARY_AND_FRESHNESS_GATE"
-      },
-      {
-        "news_id": "ENHYPEN-SBS-GAYO-D1-20261224",
+        "news_id": "SKZ-SBS-GAYO-D2-20261225",
         "engine": "VIRAL",
         "score": null,
-        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED"
+        "status": "HOLD_CLIP_VELOCITY_UNVERIFIED"
       },
       {
-        "news_id": "TXT-SBS-GAYO-D1-20261224",
+        "news_id": "JISOO-SBS-GAYO-D2-20261225",
         "engine": "VIRAL",
         "score": null,
-        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED"
+        "status": "HOLD_CLIP_VELOCITY_UNVERIFIED"
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "HOSHI official release lacks verified exceptional Mexico utility; BTS older announcement and direct episode unverified; SBS clips repeat cached metrics and reuse not validated.",
+    "no_render_reason": "Official BANGTANTV episode dated Dec 25; snapshot 175408 views, 42801 likes; CDMX 05:00 scheduled release. Not a verified 96-point breaking event; specific short clip, repeated velocity and usable assets unverified. Official release announcement confirmed; Mexico-specific availability and exceptional urgency not established. Broadcaster lineup and red carpet confirmed; specific official performance clip and current velocity unverified. Broadcaster lineup and red carpet confirmed; specific clip and current velocity unverified.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Verify new official BTS episode and current viral velocity or Mexico-direct breaking story."
+    "blocker": "Verify specific BTS or SBS short clip, fresh velocity and usable assets; no verified breaking score 96."
   }
 }
