@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
-  "mexico_date": "2026-12-24",
-  "last_updated_at": "2026-12-25T04:03:38+09:00",
+  "mexico_date": "2026-12-25",
+  "last_updated_at": "2026-12-25T15:57:04+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "Research slot: official SBS clips found; no verified velocity/reuse or Mexico stream access; no render.",
+  "selection_note": "Research slot; no verified breaking candidate or current viral velocity.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -378,16 +378,16 @@
       "score_type": "UNSCORED_GATE_FAILURE",
       "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED",
       "winning_hook": null,
-      "mexico_relevance_reason": "Mexican fandom interest plausible, local engagement unverified",
+      "mexico_relevance_reason": "Search snapshot repeats 2877 views and 615 likes; no fresh velocity measurement; SBS prohibits unauthorized redistribution.",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
       "source_urls": [
         "https://www.youtube.com/watch?v=-GpBhGwZ6CM",
         "https://programs.sbs.co.kr/enter/2026sbsgayo/clip/90855/OC485213310"
       ],
-      "source_conflict": "Official SBS upload search snapshot 2877 views, 615 likes; no comparable time series or Mexico-specific engagement; reuse not validated.",
-      "verified_at": "2026-12-25T04:03:38+09:00",
-      "last_checked_at": "2026-12-25T04:03:38+09:00"
+      "source_conflict": "Search snapshot repeats 2877 views and 615 likes; no fresh velocity measurement; SBS prohibits unauthorized redistribution.",
+      "verified_at": "2026-12-25T15:57:04+09:00",
+      "last_checked_at": "2026-12-25T15:57:04+09:00"
     },
     {
       "news_id": "TXT-SBS-GAYO-D1-20261224",
@@ -398,25 +398,75 @@
       "score_type": "UNSCORED_GATE_FAILURE",
       "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED",
       "winning_hook": null,
-      "mexico_relevance_reason": "Mexican fandom interest plausible, local engagement unverified",
+      "mexico_relevance_reason": "Search snapshot repeats 869 views and 139 likes; no fresh velocity measurement; SBS prohibits unauthorized redistribution.",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
       "source_urls": [
         "https://www.youtube.com/watch?v=GAo2kAtWCmE"
       ],
-      "source_conflict": "Official SBS upload search snapshot 869 views, 139 likes; no comparable velocity or Mexico-specific engagement; reuse not validated.",
-      "verified_at": "2026-12-25T04:03:38+09:00",
-      "last_checked_at": "2026-12-25T04:03:38+09:00"
+      "source_conflict": "Search snapshot repeats 869 views and 139 likes; no fresh velocity measurement; SBS prohibits unauthorized redistribution.",
+      "verified_at": "2026-12-25T15:57:04+09:00",
+      "last_checked_at": "2026-12-25T15:57:04+09:00"
+    },
+    {
+      "news_id": "HOSHI-TTEOKBOKKI-20261225",
+      "artist": "SEVENTEEN / HOSHI",
+      "headline_ko": "호시 신곡 TTEOKBOKKI 발매",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_MEXICO_UTILITY_AND_BREAKING_GATE",
+      "source_urls": [
+        "https://weverse.io/seventeen/notice/42009"
+      ],
+      "last_checked_at": "2026-12-25T15:57:04+09:00",
+      "mexico_relevance_reason": "Official release 18:00 KST / 03:00 CDMX; Mexico-specific availability and exceptional urgency not established.",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "winning_hook": null,
+      "source_conflict": "Official release 18:00 KST / 03:00 CDMX; Mexico-specific availability and exceptional urgency not established.",
+      "verified_at": "2026-12-25T15:57:04+09:00"
+    },
+    {
+      "news_id": "BTS-KAKA-RUN-20261225",
+      "artist": "BTS",
+      "headline_ko": "카카 출연 Run BTS 상파울루 편",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_PRIMARY_AND_FRESHNESS_GATE",
+      "source_urls": [
+        "https://www.excelsior.com.mx/espectaculos/bts-ficha-kaka-como-invitado-especial-run-bts-2-0-cuando-y-que-hora-ver-episodio",
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008904780"
+      ],
+      "last_checked_at": "2026-12-25T15:57:04+09:00",
+      "mexico_relevance_reason": "CDMX 05:00 release reported; announcement Dec 21–22; direct official episode not verified.",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "winning_hook": null,
+      "source_conflict": "CDMX 05:00 release reported; announcement Dec 21–22; direct official episode not verified."
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-25T04:03:38+09:00",
+    "run_at_kst": "2026-12-25T15:57:04+09:00",
     "run_type": "RECOVERY_RESEARCH",
-    "mexico_date": "2026-12-24",
-    "candidate_count": 5,
-    "total_screened_this_run": 5,
+    "mexico_date": "2026-12-25",
+    "candidate_count": 4,
+    "total_screened_this_run": 4,
     "new_candidates_added": 2,
     "candidate_outcomes": [
+      {
+        "news_id": "HOSHI-TTEOKBOKKI-20261225",
+        "engine": "NEWS",
+        "score": null,
+        "status": "HOLD_MEXICO_UTILITY_AND_BREAKING_GATE"
+      },
+      {
+        "news_id": "BTS-KAKA-RUN-20261225",
+        "engine": "NEWS",
+        "score": null,
+        "status": "HOLD_PRIMARY_AND_FRESHNESS_GATE"
+      },
       {
         "news_id": "ENHYPEN-SBS-GAYO-D1-20261224",
         "engine": "VIRAL",
@@ -428,33 +478,15 @@
         "engine": "VIRAL",
         "score": null,
         "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED"
-      },
-      {
-        "news_id": "SBS-GAYO-30TH-20261224-25",
-        "engine": "NEWS",
-        "score": null,
-        "status": "HOLD_MEXICO_ACCESS_UNVERIFIED"
-      },
-      {
-        "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
-        "engine": "NEWS",
-        "score": null,
-        "status": "HOLD_OLD_ANNOUNCEMENT"
-      },
-      {
-        "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
-        "engine": "NEWS",
-        "score": null,
-        "status": "HOLD_EVENT_ENDED_NO_NEW_ANNOUNCEMENT"
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "Official ENHYPEN and TXT clips verified, but comparable velocity and reuse not verified; SBS day 2 Mexico access unverified; HYBE closure is existing notice and SUHO event ended.",
+    "no_render_reason": "HOSHI official release lacks verified exceptional Mexico utility; BTS older announcement and direct episode unverified; SBS clips repeat cached metrics and reuse not validated.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Verify comparable viral velocity and usable source or first-party Mexico viewing access."
+    "blocker": "Verify new official BTS episode and current viral velocity or Mexico-direct breaking story."
   }
 }
