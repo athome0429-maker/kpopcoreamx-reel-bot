@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
-  "mexico_date": "2026-12-25",
-  "last_updated_at": "2026-12-26T04:01:47+09:00",
+  "mexico_date": "2026-12-26",
+  "last_updated_at": "2026-12-26T22:01:49+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "Research slot: no verified exceptional candidate; new official JISOO clip and Jakarta merch notice.",
+  "selection_note": "Research slot: prioritize BTS Jakarta Mexico cinema reminder for next final selection; no verified exceptional urgency or validated assets.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -269,16 +269,20 @@
       "artist": "BABYMONSTER",
       "headline_ko": "멕시코 티켓 일반판매 12월 11일 공식 공지",
       "engine": "NEWS",
-      "estimated_score": 70,
-      "score_type": "PROVISIONAL",
-      "status": "ARCHIVED_PRIOR_RUN_NOT_REVALIDATED",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_FRESHNESS_UNVERIFIED",
       "source_urls": [
-        "https://ygfamily.com/ko/artists/babymonster/notice/261"
+        "https://ygfamily.com/ko/artists/babymonster/notice/261",
+        "https://www.ticketmaster.com.mx/search?q=k-pop"
       ],
-      "verified_at": "2026-12-23T17:40:54+09:00",
-      "mexico_relevance_reason": "Mexico event or ticket information",
-      "share_reason": "No verified new actionable or viral signal",
-      "follow_reason": "No verified new follow-up trigger"
+      "verified_at": "2026-12-26T22:01:49+09:00",
+      "mexico_relevance_reason": "Mexico ticket listing",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "winning_hook": null,
+      "source_conflict": "Official seller displays low availability for March 11; onset/change not established.",
+      "last_checked_at": "2026-12-26T22:01:49+09:00"
     },
     {
       "news_id": "SUHO-CDMX-OYE-MI-AMOR-20261222",
@@ -439,12 +443,12 @@
         "https://www.youtube.com/watch?v=eAVGR5zzfyo",
         "https://www.excelsior.com.mx/espectaculos/bts-ficha-kaka-como-invitado-especial-run-bts-2-0-cuando-y-que-hora-ver-episodio"
       ],
-      "last_checked_at": "2026-12-26T04:01:47+09:00",
-      "mexico_relevance_reason": "No fresh comparable metrics or verified 96-point urgency in this search; previous snapshot not treated as current.",
-      "share_reason": "Not validated",
-      "follow_reason": "Not validated",
+      "last_checked_at": "2026-12-26T22:01:49+09:00",
+      "mexico_relevance_reason": "No new Mexico-specific evidence",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
       "winning_hook": null,
-      "source_conflict": "No fresh comparable metrics or verified 96-point urgency in this search; previous snapshot not treated as current.",
+      "source_conflict": "Search snapshot crawled yesterday repeats 175408 views; no fresh velocity.",
       "verified_at": "2026-12-25T21:58:14+09:00"
     },
     {
@@ -481,12 +485,12 @@
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
       "winning_hook": null,
-      "mexico_relevance_reason": "SBS official Dec 25 clip snapshot 20934 views, 5595 likes; no repeated velocity or verified Mexico-specific signal; SBS prohibits unauthorized redistribution.",
-      "share_reason": "Not validated",
-      "follow_reason": "Not validated",
-      "source_conflict": "SBS official Dec 25 clip snapshot 20934 views, 5595 likes; no repeated velocity or verified Mexico-specific signal; SBS prohibits unauthorized redistribution.",
+      "mexico_relevance_reason": "No new Mexico-specific evidence",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "Direct video lookup inaccessible; no new metrics.",
       "verified_at": "2026-12-26T04:01:47+09:00",
-      "last_checked_at": "2026-12-26T04:01:47+09:00"
+      "last_checked_at": "2026-12-26T22:01:49+09:00"
     },
     {
       "news_id": "BTS-JAKARTA-MERCH-20261225",
@@ -506,21 +510,60 @@
         "https://weverse.io/bts/notice/42011"
       ],
       "verified_at": "2026-12-26T04:01:47+09:00"
+    },
+    {
+      "news_id": "BTS-JAKARTA-LIVEVIEWING-20261229",
+      "artist": "BTS",
+      "headline_ko": "자카르타 공연 멕시코 극장 12월 29일 상영",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_ASSET_AND_OFFSLOT_GATE",
+      "winning_hook": null,
+      "mexico_relevance_reason": "Mexico cinema listings",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=2RpPN8TrIkw",
+        "https://cinepolis.com/mas-que-cine/pelicula/bts-world-tour-arirang-in-jakarta"
+      ],
+      "source_conflict": "Official Dec 24 teaser and Dec 29 11:00 listings in CDMX Norte; original sale announced Nov 5; no verified new urgency or asset preflight.",
+      "last_checked_at": "2026-12-26T22:01:49+09:00",
+      "verified_at": "2026-12-26T22:01:49+09:00"
+    },
+    {
+      "news_id": "ENHYPEN-NAGOYA-20261226",
+      "artist": "ENHYPEN",
+      "headline_ko": "나고야 공연",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_NO_NEW_MEXICO_UTILITY",
+      "winning_hook": null,
+      "mexico_relevance_reason": "No new Mexico-specific evidence",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_urls": [
+        "https://weverse.io/enhypen/notice/35099"
+      ],
+      "source_conflict": "Official schedule confirmed, no new event or Mexico utility.",
+      "last_checked_at": "2026-12-26T22:01:49+09:00",
+      "verified_at": "2026-12-26T22:01:49+09:00"
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-26T04:01:47+09:00",
+    "run_at_kst": "2026-12-26T22:01:49+09:00",
     "run_type": "RECOVERY_RESEARCH",
-    "mexico_date": "2026-12-25",
-    "candidate_count": 4,
-    "total_screened_this_run": 4,
-    "new_candidates_added": 1,
+    "mexico_date": "2026-12-26",
+    "candidate_count": 5,
+    "total_screened_this_run": 5,
+    "new_candidates_added": 2,
     "candidate_outcomes": [
       {
-        "news_id": "JISOO-SBS-GAYO-D2-20261225",
-        "engine": "VIRAL",
+        "news_id": "BTS-JAKARTA-LIVEVIEWING-20261229",
+        "engine": "NEWS",
         "score": null,
-        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED"
+        "status": "HOLD_ASSET_AND_OFFSLOT_GATE"
       },
       {
         "news_id": "BTS-KAKA-RUN-20261225",
@@ -529,25 +572,31 @@
         "status": "HOLD_BREAKING_GATE"
       },
       {
-        "news_id": "SKZ-SBS-GAYO-D2-20261225",
+        "news_id": "JISOO-SBS-GAYO-D2-20261225",
         "engine": "VIRAL",
         "score": null,
-        "status": "HOLD_CLIP_VELOCITY_UNVERIFIED"
+        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED"
       },
       {
-        "news_id": "BTS-JAKARTA-MERCH-20261225",
+        "news_id": "ENHYPEN-NAGOYA-20261226",
         "engine": "NEWS",
         "score": null,
-        "status": "HOLD_MEXICO_UTILITY_AND_BREAKING_GATE"
+        "status": "HOLD_NO_NEW_MEXICO_UTILITY"
+      },
+      {
+        "news_id": "BABYMONSTER-CDMX-TOUR-20261211",
+        "engine": "NEWS",
+        "score": null,
+        "status": "HOLD_FRESHNESS_UNVERIFIED"
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "SBS official Dec 25 clip snapshot 20934 views, 5595 likes; no repeated velocity or verified Mexico-specific signal; SBS prohibits unauthorized redistribution. No fresh comparable metrics or verified 96-point urgency in this search; previous snapshot not treated as current. No specific official performance clip or fresh velocity located in this search. HYBE official Dec 25 notice confirms local on-site sales; no Mexico-specific access or urgent utility.",
+    "no_render_reason": "Official Dec 24 teaser and Dec 29 11:00 listings in CDMX Norte; original sale announced Nov 5; no verified new urgency or asset preflight. Search snapshot crawled yesterday repeats 175408 views; no fresh velocity. Direct video lookup inaccessible; no new metrics. Official schedule confirmed, no new event or Mexico utility. Official seller displays low availability for March 11; onset/change not established.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Fresh comparable clip metrics, Mexico relevance and usable assets; no verified breaking score 96."
+    "blocker": "Validate cinema poster asset and current local showtimes; assess score at next final selection. No verified off-slot urgency."
   }
 }
