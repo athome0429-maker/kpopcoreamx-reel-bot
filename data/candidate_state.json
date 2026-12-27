@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
   "mexico_date": "2026-12-26",
-  "last_updated_at": "2026-12-27T03:57:42.171+09:00",
+  "last_updated_at": "2026-12-27T10:03:07+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "Research slot: BTS Mexico cinema remains next selection lead; SKZ official clip newly located but velocity/reuse unverified.",
+  "selection_note": "10 KST final selection: no qualified candidate; BTS local showtimes confirmed but old announcement and asset preflight incomplete.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -252,17 +252,17 @@
       "engine": "NEWS",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_OLD_ANNOUNCEMENT",
+      "status": "HOLD_FRESHNESS_GATE",
       "source_urls": [
         "https://weverse.io/txt/notice/41802?hl=es"
       ],
-      "verified_at": "2026-12-25T04:03:38+09:00",
+      "verified_at": "2026-12-27T10:03:07+09:00",
       "mexico_relevance_reason": "Mexico local time or event relevance",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
       "winning_hook": null,
-      "source_conflict": "Official closure Dec 25, reopening Dec 26; existing notice, not fresh announcement.",
-      "last_checked_at": "2026-12-25T04:03:38+09:00"
+      "source_conflict": "HYBE official notice confirms CDMX Dec 18–Jan 3 at C. Río Elba 20; no new announcement within 48h verified.",
+      "last_checked_at": "2026-12-27T10:03:07+09:00"
     },
     {
       "news_id": "BABYMONSTER-CDMX-TOUR-20261211",
@@ -469,9 +469,9 @@
       "mexico_relevance_reason": "No specific official performance clip or fresh velocity located in this search.",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
-      "source_conflict": "Newly located SBS official clip Dec 25: cached 6771 views, 1497 likes; KOCOWA clip 6579 views, 379 likes. No reliable velocity series; SBS explicitly prohibits unauthorized redistribution.",
-      "verified_at": "2026-12-27T03:57:42.171+09:00",
-      "last_checked_at": "2026-12-27T03:57:42.171+09:00"
+      "source_conflict": "SBS cached 6771 views/1497 likes unchanged; no current velocity; explicit redistribution restriction.",
+      "verified_at": "2026-12-27T10:03:07+09:00",
+      "last_checked_at": "2026-12-27T10:03:07+09:00"
     },
     {
       "news_id": "JISOO-SBS-GAYO-D2-20261225",
@@ -490,9 +490,9 @@
       "mexico_relevance_reason": "No new Mexico-specific evidence",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "Direct video lookup inaccessible; no new metrics.",
-      "verified_at": "2026-12-26T04:01:47+09:00",
-      "last_checked_at": "2026-12-26T22:01:49+09:00"
+      "source_conflict": "SBS cached 20934 views/5595 likes unchanged; no current velocity; explicit redistribution restriction.",
+      "verified_at": "2026-12-27T10:03:07+09:00",
+      "last_checked_at": "2026-12-27T10:03:07+09:00"
     },
     {
       "news_id": "BTS-JAKARTA-MERCH-20261225",
@@ -521,7 +521,7 @@
       "engine": "NEWS",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_SHOWTIMES_ASSET_AND_OFFSLOT_GATE",
+      "status": "HOLD_FRESHNESS_AND_ASSET_GATE",
       "winning_hook": null,
       "mexico_relevance_reason": "Mexico cinema listings",
       "share_reason": "Not fully validated",
@@ -530,9 +530,9 @@
         "https://www.youtube.com/watch?v=2RpPN8TrIkw",
         "https://cinepolis.com/mas-que-cine/pelicula/bts-world-tour-arirang-in-jakarta"
       ],
-      "source_conflict": "Official Dec 24 teaser confirms Dec 29; Cinepolis Mexico listing loads but exact showtimes unavailable in retrieved page. Poster linked but not technically validated; no new urgency.",
-      "last_checked_at": "2026-12-27T03:57:42.171+09:00",
-      "verified_at": "2026-12-27T03:57:42.171+09:00"
+      "source_conflict": "Cinépolis official listing confirms Dec 29 11:00 at four CDMX Norte complexes; announcement dates back to Nov 2, no new change within 48h verified; poster bytes/dimensions not validated.",
+      "last_checked_at": "2026-12-27T10:03:07+09:00",
+      "verified_at": "2026-12-27T10:03:07+09:00"
     },
     {
       "news_id": "ENHYPEN-NAGOYA-20261226",
@@ -555,39 +555,49 @@
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-27T03:57:42.171+09:00",
-    "run_type": "RECOVERY_RESEARCH",
+    "run_at_kst": "2026-12-27T10:03:07+09:00",
+    "run_type": "RECOVERY_FINAL_SELECTION",
     "mexico_date": "2026-12-26",
-    "candidate_count": 3,
-    "total_screened_this_run": 3,
+    "candidate_count": 4,
+    "total_screened_this_run": 4,
     "new_candidates_added": 0,
     "candidate_outcomes": [
       {
         "news_id": "BTS-JAKARTA-LIVEVIEWING-20261229",
         "engine": "NEWS",
         "score": null,
-        "status": "HOLD_SHOWTIMES_ASSET_AND_OFFSLOT_GATE"
+        "status": "HOLD_FRESHNESS_AND_ASSET_GATE",
+        "reason": "Cinépolis official listing confirms Dec 29 11:00 at four CDMX Norte complexes; announcement dates back to Nov 2, no new change within 48h verified; poster bytes/dimensions not validated."
       },
       {
         "news_id": "SKZ-SBS-GAYO-D2-20261225",
         "engine": "VIRAL",
         "score": null,
-        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED"
+        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED",
+        "reason": "SBS cached 6771 views/1497 likes unchanged; no current velocity; explicit redistribution restriction."
       },
       {
-        "news_id": "BTS-JAKARTA-MERCH-20261225",
+        "news_id": "JISOO-SBS-GAYO-D2-20261225",
+        "engine": "VIRAL",
+        "score": null,
+        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED",
+        "reason": "SBS cached 20934 views/5595 likes unchanged; no current velocity; explicit redistribution restriction."
+      },
+      {
+        "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
         "engine": "NEWS",
         "score": null,
-        "status": "HOLD_MEXICO_UTILITY_AND_BREAKING_GATE"
+        "status": "HOLD_FRESHNESS_GATE",
+        "reason": "HYBE official notice confirms CDMX Dec 18–Jan 3 at C. Río Elba 20; no new announcement within 48h verified."
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "Official Dec 24 teaser confirms Dec 29; Cinepolis Mexico listing loads but exact showtimes unavailable in retrieved page. Poster linked but not technically validated; no new urgency. Newly located SBS official clip Dec 25: cached 6771 views, 1497 likes; KOCOWA clip 6579 views, 379 likes. No reliable velocity series; SBS explicitly prohibits unauthorized redistribution. Official Weverse pickup guide reconfirmed; Jakarta-only collection, no Mexican utility.",
+    "no_render_reason": "Cinépolis official listing confirms Dec 29 11:00 at four CDMX Norte complexes; announcement dates back to Nov 2, no new change within 48h verified; poster bytes/dimensions not validated. SBS cached 6771 views/1497 likes unchanged; no current velocity; explicit redistribution restriction. SBS cached 20934 views/5595 likes unchanged; no current velocity; explicit redistribution restriction. HYBE official notice confirms CDMX Dec 18–Jan 3 at C. Río Elba 20; no new announcement within 48h verified.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Verify Mexico cinema local showtimes and poster preflight; verify current viral velocity and usable source."
+    "blocker": "Fresh first-party update or current viral velocity and technically validated usable asset required."
   }
 }
