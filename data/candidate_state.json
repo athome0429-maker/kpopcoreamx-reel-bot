@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
-  "mexico_date": "2026-12-26",
-  "last_updated_at": "2026-12-27T10:03:07+09:00",
+  "mexico_date": "2026-12-27",
+  "last_updated_at": "2026-12-27T21:56:51+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "10 KST final selection: no qualified candidate; BTS local showtimes confirmed but old announcement and asset preflight incomplete.",
+  "selection_note": "22 KST research: no verified breaking candidate; previous 16 KST state write missing; no retrospective run fabricated.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -254,15 +254,16 @@
       "score_type": "UNSCORED_GATE_FAILURE",
       "status": "HOLD_FRESHNESS_GATE",
       "source_urls": [
-        "https://weverse.io/txt/notice/41802?hl=es"
+        "https://weverse.io/txt/notice/41802?hl=es",
+        "https://weverse.io/seventeen/notice/41361"
       ],
       "verified_at": "2026-12-27T10:03:07+09:00",
-      "mexico_relevance_reason": "Mexico local time or event relevance",
+      "mexico_relevance_reason": "Official pop-up announcement is old; no fresh change verified.",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
       "winning_hook": null,
-      "source_conflict": "HYBE official notice confirms CDMX Dec 18–Jan 3 at C. Río Elba 20; no new announcement within 48h verified.",
-      "last_checked_at": "2026-12-27T10:03:07+09:00"
+      "source_conflict": "Official pop-up announcement is old; no fresh change verified.",
+      "last_checked_at": "2026-12-27T21:56:51+09:00"
     },
     {
       "news_id": "BABYMONSTER-CDMX-TOUR-20261211",
@@ -274,15 +275,16 @@
       "status": "HOLD_FRESHNESS_UNVERIFIED",
       "source_urls": [
         "https://ygfamily.com/ko/artists/babymonster/notice/261",
-        "https://www.ticketmaster.com.mx/search?q=k-pop"
+        "https://www.ticketmaster.com.mx/search?q=k-pop",
+        "https://www.ticketmaster.com.mx/search?q=kpop&tt_scene=anchor_view"
       ],
       "verified_at": "2026-12-26T22:01:49+09:00",
-      "mexico_relevance_reason": "Mexico ticket listing",
-      "share_reason": "Not fully validated",
-      "follow_reason": "Not fully validated",
+      "mexico_relevance_reason": "Ticketmaster still shows low availability March 11 2027; no new change or urgency verified.",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
       "winning_hook": null,
-      "source_conflict": "Official seller displays low availability for March 11; onset/change not established.",
-      "last_checked_at": "2026-12-26T22:01:49+09:00"
+      "source_conflict": "Ticketmaster still shows low availability March 11 2027; no new change or urgency verified.",
+      "last_checked_at": "2026-12-27T21:56:51+09:00"
     },
     {
       "news_id": "SUHO-CDMX-OYE-MI-AMOR-20261222",
@@ -552,52 +554,93 @@
       "source_conflict": "Official schedule confirmed, no new event or Mexico utility.",
       "last_checked_at": "2026-12-26T22:01:49+09:00",
       "verified_at": "2026-12-26T22:01:49+09:00"
+    },
+    {
+      "news_id": "BTS-V-JAKARTA-BIRTHDAY-20261227",
+      "artist": "BTS / V",
+      "headline_ko": "자카르타 뷔 생일 팬 프로젝트",
+      "engine": "VIRAL",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_PRIMARY_CLIP_VELOCITY_UNVERIFIED",
+      "source_urls": [
+        "https://t.co/OrmKkgnuro",
+        "https://weverse.io/bts/feed",
+        "https://www.bighitsmusic.com/event/arirang-jakarta"
+      ],
+      "last_checked_at": "2026-12-27T21:56:51+09:00",
+      "mexico_relevance_reason": "Dec 27 media reports birthday buses; organizer confirmation, primary clip, current velocity and Mexico bridge not verified.",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "winning_hook": null,
+      "source_conflict": "Dec 27 media reports birthday buses; organizer confirmation, primary clip, current velocity and Mexico bridge not verified."
+    },
+    {
+      "news_id": "SKZ-MUSICBANK-JAPAN-BROADCAST-20261230",
+      "artist": "Stray Kids",
+      "headline_ko": "뮤직뱅크 일본 공연 12월 30일 방송",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_MEXICO_ACCESS_UNVERIFIED",
+      "source_urls": [
+        "https://www.hulu.jp/events/1226109",
+        "https://www.youtube.com/watch?v=svSbzD_cjbI",
+        "https://www.kpopguidebook.com/2026/12/music-bank-global-festival-2026-horario-mexico.html"
+      ],
+      "last_checked_at": "2026-12-27T21:56:51+09:00",
+      "mexico_relevance_reason": "KBS and Hulu confirm Korea/Japan broadcast; Mexico access not confirmed; original announcement older than 48h.",
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "winning_hook": null,
+      "source_conflict": "KBS and Hulu confirm Korea/Japan broadcast; Mexico access not confirmed; original announcement older than 48h.",
+      "verified_at": "2026-12-27T21:56:51+09:00"
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-27T10:03:07+09:00",
-    "run_type": "RECOVERY_FINAL_SELECTION",
-    "mexico_date": "2026-12-26",
+    "run_at_kst": "2026-12-27T21:56:51+09:00",
+    "run_type": "RECOVERY_RESEARCH",
+    "mexico_date": "2026-12-27",
     "candidate_count": 4,
     "total_screened_this_run": 4,
-    "new_candidates_added": 0,
+    "new_candidates_added": 2,
     "candidate_outcomes": [
       {
-        "news_id": "BTS-JAKARTA-LIVEVIEWING-20261229",
+        "news_id": "BTS-V-JAKARTA-BIRTHDAY-20261227",
+        "engine": "VIRAL",
+        "score": null,
+        "status": "HOLD_PRIMARY_CLIP_VELOCITY_UNVERIFIED",
+        "reason": "Dec 27 media reports birthday buses; organizer confirmation, primary clip, current velocity and Mexico bridge not verified."
+      },
+      {
+        "news_id": "SKZ-MUSICBANK-JAPAN-BROADCAST-20261230",
         "engine": "NEWS",
         "score": null,
-        "status": "HOLD_FRESHNESS_AND_ASSET_GATE",
-        "reason": "Cinépolis official listing confirms Dec 29 11:00 at four CDMX Norte complexes; announcement dates back to Nov 2, no new change within 48h verified; poster bytes/dimensions not validated."
+        "status": "HOLD_MEXICO_ACCESS_UNVERIFIED",
+        "reason": "KBS and Hulu confirm Korea/Japan broadcast; Mexico access not confirmed; original announcement older than 48h."
       },
       {
-        "news_id": "SKZ-SBS-GAYO-D2-20261225",
-        "engine": "VIRAL",
+        "news_id": "BABYMONSTER-CDMX-TOUR-20261211",
+        "engine": "NEWS",
         "score": null,
-        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED",
-        "reason": "SBS cached 6771 views/1497 likes unchanged; no current velocity; explicit redistribution restriction."
-      },
-      {
-        "news_id": "JISOO-SBS-GAYO-D2-20261225",
-        "engine": "VIRAL",
-        "score": null,
-        "status": "HOLD_VELOCITY_AND_REUSE_UNVERIFIED",
-        "reason": "SBS cached 20934 views/5595 likes unchanged; no current velocity; explicit redistribution restriction."
+        "status": "HOLD_FRESHNESS_UNVERIFIED",
+        "reason": "Ticketmaster still shows low availability March 11 2027; no new change or urgency verified."
       },
       {
         "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
         "engine": "NEWS",
         "score": null,
         "status": "HOLD_FRESHNESS_GATE",
-        "reason": "HYBE official notice confirms CDMX Dec 18–Jan 3 at C. Río Elba 20; no new announcement within 48h verified."
+        "reason": "Official pop-up announcement is old; no fresh change verified."
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "Cinépolis official listing confirms Dec 29 11:00 at four CDMX Norte complexes; announcement dates back to Nov 2, no new change within 48h verified; poster bytes/dimensions not validated. SBS cached 6771 views/1497 likes unchanged; no current velocity; explicit redistribution restriction. SBS cached 20934 views/5595 likes unchanged; no current velocity; explicit redistribution restriction. HYBE official notice confirms CDMX Dec 18–Jan 3 at C. Río Elba 20; no new announcement within 48h verified.",
+    "no_render_reason": "Dec 27 media reports birthday buses; organizer confirmation, primary clip, current velocity and Mexico bridge not verified. KBS and Hulu confirm Korea/Japan broadcast; Mexico access not confirmed; original announcement older than 48h. Ticketmaster still shows low availability March 11 2027; no new change or urgency verified. Official pop-up announcement is old; no fresh change verified.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Fresh first-party update or current viral velocity and technically validated usable asset required."
+    "blocker": "Fresh first-party Mexico-access update or primary viral clip with current velocity and usable asset required."
   }
 }
