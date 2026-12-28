@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
-  "mexico_date": "2026-12-27",
-  "last_updated_at": "2026-12-27T21:56:51+09:00",
+  "mexico_date": "2026-12-28",
+  "last_updated_at": "2026-12-28T21:56:21+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "22 KST research: no verified breaking candidate; previous 16 KST state write missing; no retrospective run fabricated.",
+  "selection_note": "22 KST research; prior state dated Dec 27, intervening runs not reconstructed. No verified breaking candidate.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -346,18 +346,20 @@
       "artist": "Stray Kids / Lee Know",
       "headline_ko": "리노 솔로 KNOW 일정 12월 23일 JYP 공식 공개",
       "engine": "NEWS",
-      "estimated_score": 81,
-      "score_type": "PROVISIONAL",
-      "status": "HOLD_BELOW_FLOOR_MEXICO_UTILITY_LIMITED",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_NO_NEW_UTILITY",
       "source_urls": [
         "https://straykids.jype.com/notice/mjf3fwyr?NoticeNumber=1488",
-        "https://straykids.jype.com/notice/ll7hxqw8"
+        "https://straykids.jype.com/notice/ll7hxqw8",
+        "https://straykids.jype.com/notice/8wsryj3i?NoticeNumber=1492"
       ],
       "verified_at": "2026-12-24T09:56:51+09:00",
-      "last_checked_at": "2026-12-24T09:56:51+09:00",
+      "last_checked_at": "2026-12-28T21:56:21+09:00",
       "mexico_relevance_reason": "CDMX pre-release Jan 11 23:00 and album Jan 18 23:00; local preorder availability not verified.",
       "share_reason": "Fresh fandom schedule but no Mexico-specific purchase information.",
-      "follow_reason": "Possible future album updates; local follow-up not confirmed."
+      "follow_reason": "Possible future album updates; local follow-up not confirmed.",
+      "source_conflict": "JYP Dec 27 Favorites promo confirms existing Jan 12/19 dates; no new Mexico-specific actionable change or breaking urgency."
     },
     {
       "news_id": "BTS-TIKTOK-CONTROVERSY-20261223",
@@ -440,17 +442,18 @@
       "engine": "NEWS",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_BREAKING_GATE",
+      "status": "HOLD_VELOCITY_UNVERIFIED",
       "source_urls": [
         "https://www.youtube.com/watch?v=eAVGR5zzfyo",
-        "https://www.excelsior.com.mx/espectaculos/bts-ficha-kaka-como-invitado-especial-run-bts-2-0-cuando-y-que-hora-ver-episodio"
+        "https://www.excelsior.com.mx/espectaculos/bts-ficha-kaka-como-invitado-especial-run-bts-2-0-cuando-y-que-hora-ver-episodio",
+        "https://www.kpopguidebook.com/2026/12/kpop-latinoamerica-semana-2026-12-28.html"
       ],
-      "last_checked_at": "2026-12-26T22:01:49+09:00",
+      "last_checked_at": "2026-12-28T21:56:21+09:00",
       "mexico_relevance_reason": "No new Mexico-specific evidence",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
       "winning_hook": null,
-      "source_conflict": "Search snapshot crawled yesterday repeats 175408 views; no fresh velocity.",
+      "source_conflict": "Dec 25 episode and Jan 1 follow-up reported; no current primary clip velocity or usable asset verified.",
       "verified_at": "2026-12-25T21:58:14+09:00"
     },
     {
@@ -588,59 +591,52 @@
         "https://www.youtube.com/watch?v=svSbzD_cjbI",
         "https://www.kpopguidebook.com/2026/12/music-bank-global-festival-2026-horario-mexico.html"
       ],
-      "last_checked_at": "2026-12-27T21:56:51+09:00",
+      "last_checked_at": "2026-12-28T21:56:21+09:00",
       "mexico_relevance_reason": "KBS and Hulu confirm Korea/Japan broadcast; Mexico access not confirmed; original announcement older than 48h.",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
       "winning_hook": null,
-      "source_conflict": "KBS and Hulu confirm Korea/Japan broadcast; Mexico access not confirmed; original announcement older than 48h.",
+      "source_conflict": "Dec 27 updated guide still reports no official Latin America stream; no new first-party Mexico access.",
       "verified_at": "2026-12-27T21:56:51+09:00"
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-27T21:56:51+09:00",
+    "run_at_kst": "2026-12-28T21:56:21+09:00",
     "run_type": "RECOVERY_RESEARCH",
-    "mexico_date": "2026-12-27",
-    "candidate_count": 4,
-    "total_screened_this_run": 4,
-    "new_candidates_added": 2,
+    "mexico_date": "2026-12-28",
+    "candidate_count": 3,
+    "total_screened_this_run": 3,
+    "new_candidates_added": 0,
     "candidate_outcomes": [
       {
-        "news_id": "BTS-V-JAKARTA-BIRTHDAY-20261227",
+        "news_id": "LEEKNOW-KNOW-TIMETABLE-20261223",
+        "engine": "NEWS",
+        "score": null,
+        "status": "HOLD_NO_NEW_UTILITY",
+        "reason": "JYP Dec 27 Favorites promo confirms existing Jan 12/19 dates; no new Mexico-specific actionable change or breaking urgency."
+      },
+      {
+        "news_id": "BTS-KAKA-RUN-20261225",
         "engine": "VIRAL",
         "score": null,
-        "status": "HOLD_PRIMARY_CLIP_VELOCITY_UNVERIFIED",
-        "reason": "Dec 27 media reports birthday buses; organizer confirmation, primary clip, current velocity and Mexico bridge not verified."
+        "status": "HOLD_VELOCITY_UNVERIFIED",
+        "reason": "Dec 25 episode and Jan 1 follow-up reported; no current primary clip velocity or usable asset verified."
       },
       {
         "news_id": "SKZ-MUSICBANK-JAPAN-BROADCAST-20261230",
         "engine": "NEWS",
         "score": null,
         "status": "HOLD_MEXICO_ACCESS_UNVERIFIED",
-        "reason": "KBS and Hulu confirm Korea/Japan broadcast; Mexico access not confirmed; original announcement older than 48h."
-      },
-      {
-        "news_id": "BABYMONSTER-CDMX-TOUR-20261211",
-        "engine": "NEWS",
-        "score": null,
-        "status": "HOLD_FRESHNESS_UNVERIFIED",
-        "reason": "Ticketmaster still shows low availability March 11 2027; no new change or urgency verified."
-      },
-      {
-        "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
-        "engine": "NEWS",
-        "score": null,
-        "status": "HOLD_FRESHNESS_GATE",
-        "reason": "Official pop-up announcement is old; no fresh change verified."
+        "reason": "Dec 27 updated guide still reports no official Latin America stream; no new first-party Mexico access."
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "Dec 27 media reports birthday buses; organizer confirmation, primary clip, current velocity and Mexico bridge not verified. KBS and Hulu confirm Korea/Japan broadcast; Mexico access not confirmed; original announcement older than 48h. Ticketmaster still shows low availability March 11 2027; no new change or urgency verified. Official pop-up announcement is old; no fresh change verified.",
+    "no_render_reason": "JYP Dec 27 Favorites promo confirms existing Jan 12/19 dates; no new Mexico-specific actionable change or breaking urgency. Dec 25 episode and Jan 1 follow-up reported; no current primary clip velocity or usable asset verified. Dec 27 updated guide still reports no official Latin America stream; no new first-party Mexico access.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Fresh first-party Mexico-access update or primary viral clip with current velocity and usable asset required."
+    "blocker": "Fresh first-party Mexico utility or current primary viral velocity and validated assets required."
   }
 }
