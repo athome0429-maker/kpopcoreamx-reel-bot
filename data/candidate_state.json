@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
   "mexico_date": "2026-12-29",
-  "last_updated_at": "2026-12-30T04:02:25+09:00",
+  "last_updated_at": "2026-12-30T00:57:19.649Z",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "04 KST research; prior persisted state Dec 29 16:00; missing 22 KST run not reconstructed. No verified time-sensitive qualified candidate.",
+  "selection_note": "10 KST regular selection; no candidate clears mandatory verification gates.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -594,14 +594,15 @@
         "https://www.hulu.jp/events/1226109",
         "https://www.youtube.com/watch?v=svSbzD_cjbI",
         "https://www.kpopguidebook.com/2026/12/music-bank-global-festival-2026-horario-mexico.html",
-        "https://www.music-bank.jp/"
+        "https://www.music-bank.jp/",
+        "https://kbsworld.co.jp/program/detail?prSn=1975"
       ],
-      "last_checked_at": "2026-12-30T04:02:25+09:00",
-      "mexico_relevance_reason": "Official festival confirms Dec 13 lineup; Dec 30 broadcast reported but Mexico official access not verified.",
+      "last_checked_at": "2026-12-30T00:57:19.649Z",
+      "mexico_relevance_reason": "KBS World Japan confirms Dec 30 20:15 JST and lineup; Mexico access not confirmed; independent guide reports no announced Latin America stream.",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
       "winning_hook": null,
-      "source_conflict": "Official festival confirms Dec 13 lineup; Dec 30 broadcast reported but Mexico official access not verified.",
+      "source_conflict": "KBS World Japan confirms Dec 30 20:15 JST and lineup; Mexico access not confirmed; independent guide reports no announced Latin America stream.",
       "verified_at": "2026-12-27T21:56:51+09:00"
     },
     {
@@ -632,11 +633,11 @@
       "score_type": "UNSCORED_GATE_FAILURE",
       "status": "HOLD_VELOCITY_UNVERIFIED",
       "winning_hook": null,
-      "last_checked_at": "2026-12-30T04:02:25+09:00",
-      "mexico_relevance_reason": "Official Dec 29 video has Spanish subtitles and indexed 32000 views, 17338 likes; single snapshot cannot establish velocity; no specific share-worthy moment or reusable asset validated.",
+      "last_checked_at": "2026-12-30T00:57:19.649Z",
+      "mexico_relevance_reason": "Direct YouTube lookup inaccessible this run; no comparable current views or validated share-worthy clip.",
       "share_reason": "Not validated",
       "follow_reason": "Not validated",
-      "source_conflict": "Official Dec 29 video has Spanish subtitles and indexed 32000 views, 17338 likes; single snapshot cannot establish velocity; no specific share-worthy moment or reusable asset validated.",
+      "source_conflict": "Direct YouTube lookup inaccessible this run; no comparable current views or validated share-worthy clip.",
       "source_urls": [
         "https://www.youtube.com/watch?v=7r32vOE-c9A"
       ]
@@ -658,52 +659,63 @@
       "source_urls": [
         "https://weverse.io/bts/live/4-245284571?hl=es"
       ]
+    },
+    {
+      "news_id": "BTS-V-BIRTHDAY-20261230",
+      "artist": "BTS / V",
+      "headline_ko": "뷔 생일",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "winning_hook": null,
+      "share_reason": "Not validated",
+      "follow_reason": "Not validated",
+      "status": "HOLD_NO_NEW_OFFICIAL_CONTENT",
+      "last_checked_at": "2026-12-30T00:57:19.649Z",
+      "mexico_relevance_reason": "Official BTS Japan profile confirms birthday Dec 30, but no new official birthday content or Mexico-specific utility validated.",
+      "source_conflict": "Official BTS Japan profile confirms birthday Dec 30, but no new official birthday content or Mexico-specific utility validated.",
+      "source_urls": [
+        "https://bts-official.jp/profile/V"
+      ]
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-30T04:02:25+09:00",
-    "run_type": "RECOVERY_RESEARCH",
+    "run_at_kst": "2026-12-30T00:57:19.649Z",
+    "run_type": "RECOVERY_SELECTION",
     "mexico_date": "2026-12-29",
-    "candidate_count": 4,
-    "total_screened_this_run": 4,
-    "new_candidates_added": 2,
+    "candidate_count": 3,
+    "total_screened_this_run": 3,
+    "new_candidates_added": 1,
     "candidate_outcomes": [
       {
         "news_id": "SKZ-SEUNGMIN-VLOG-20261229",
         "engine": "VIRAL",
         "score": null,
         "status": "HOLD_VELOCITY_UNVERIFIED",
-        "reason": "Official Dec 29 video has Spanish subtitles and indexed 32000 views, 17338 likes; single snapshot cannot establish velocity; no specific share-worthy moment or reusable asset validated."
-      },
-      {
-        "news_id": "SKZ-SEUNGMIN-COVER-20261227",
-        "engine": "VIRAL",
-        "score": null,
-        "status": "HOLD_FRESHNESS_VELOCITY",
-        "reason": "Official upload dated Dec 26, outside 48h window; cached 20587 views and 13185 likes do not establish current velocity."
+        "reason": "Direct YouTube lookup inaccessible this run; no comparable current views or validated share-worthy clip."
       },
       {
         "news_id": "SKZ-MUSICBANK-JAPAN-BROADCAST-20261230",
         "engine": "NEWS",
         "score": null,
         "status": "HOLD_MEXICO_ACCESS_UNVERIFIED",
-        "reason": "Official festival confirms Dec 13 lineup; Dec 30 broadcast reported but Mexico official access not verified."
+        "reason": "KBS World Japan confirms Dec 30 20:15 JST and lineup; Mexico access not confirmed; independent guide reports no announced Latin America stream."
       },
       {
-        "news_id": "BTS-BYE2026-LIVE-20261228",
-        "engine": "VIRAL",
+        "news_id": "BTS-V-BIRTHDAY-20261230",
+        "engine": "NEWS",
         "score": null,
-        "status": "HOLD_VELOCITY_UNVERIFIED",
-        "reason": "Official Weverse Dec 28 live confirmed; no current velocity, specific Mexico bridge or usable clip verified."
+        "status": "HOLD_NO_NEW_OFFICIAL_CONTENT",
+        "reason": "Official BTS Japan profile confirms birthday Dec 30, but no new official birthday content or Mexico-specific utility validated."
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "Official Dec 29 video has Spanish subtitles and indexed 32000 views, 17338 likes; single snapshot cannot establish velocity; no specific share-worthy moment or reusable asset validated. Official upload dated Dec 26, outside 48h window; cached 20587 views and 13185 likes do not establish current velocity. Official festival confirms Dec 13 lineup; Dec 30 broadcast reported but Mexico official access not verified. Official Weverse Dec 28 live confirmed; no current velocity, specific Mexico bridge or usable clip verified.",
+    "no_render_reason": "Direct YouTube lookup inaccessible this run; no comparable current views or validated share-worthy clip. KBS World Japan confirms Dec 30 20:15 JST and lineup; Mexico access not confirmed; independent guide reports no announced Latin America stream. Official BTS Japan profile confirms birthday Dec 30, but no new official birthday content or Mexico-specific utility validated.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Current viral velocity, specific Mexico share value and validated usable assets or official Mexico broadcast access required."
+    "blocker": "Current comparable viral metrics or new official Mexico-relevant content and validated assets required."
   }
 }
