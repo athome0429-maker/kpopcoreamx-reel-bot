@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
-  "mexico_date": "2026-12-29",
-  "last_updated_at": "2026-12-30T00:57:19.649Z",
+  "mexico_date": "2026-12-31",
+  "last_updated_at": "2026-12-31T16:00:32+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "10 KST regular selection; no candidate clears mandatory verification gates.",
+  "selection_note": "16 KST research; no exceptional candidate fully validated. Prior missing runs not reconstructed.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -250,23 +250,22 @@
     },
     {
       "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
-      "artist": "HYBE",
-      "headline_ko": "멕시코 팝업 12월 25일 휴점",
+      "artist": "ENHYPEN",
+      "headline_ko": "멕시코시티 팝업 연말 운영",
       "engine": "NEWS",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_FRESHNESS_GATE",
+      "status": "HOLD_NO_FRESH_UPDATE",
       "source_urls": [
-        "https://weverse.io/txt/notice/41802?hl=es",
-        "https://weverse.io/seventeen/notice/41361"
+        "https://weverse.io/enhypen/notice/41787"
       ],
       "verified_at": "2026-12-27T10:03:07+09:00",
-      "mexico_relevance_reason": "Official pop-up announcement is old; no fresh change verified.",
-      "share_reason": "Not validated",
-      "follow_reason": "Not validated",
+      "mexico_relevance_reason": "HYBE confirms Jan 1 closure and Jan 3 end; existing announcement, no new availability or change verified.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
       "winning_hook": null,
-      "source_conflict": "Official pop-up announcement is old; no fresh change verified.",
-      "last_checked_at": "2026-12-27T21:56:51+09:00"
+      "source_conflict": "HYBE confirms Jan 1 closure and Jan 3 end; existing announcement, no new availability or change verified.",
+      "last_checked_at": "2026-12-31T16:00:32+09:00"
     },
     {
       "news_id": "BABYMONSTER-CDMX-TOUR-20261211",
@@ -677,45 +676,108 @@
       "source_urls": [
         "https://bts-official.jp/profile/V"
       ]
+    },
+    {
+      "news_id": "MBC-GAYO-MX-LIVE-20261231",
+      "artist": "Stray Kids / ENHYPEN / TXT",
+      "headline_ko": "MBC 가요대제전 멕시코 생중계",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_ASSET_AND_SCORE_UNVERIFIED",
+      "winning_hook": null,
+      "last_checked_at": "2026-12-31T16:00:32+09:00",
+      "mexico_relevance_reason": "MBC and Muniverse confirm 20:50 KST (05:50 CDMX), worldwide except Japan, KRW 25000; ticket deadline 22:50 KST. Genuine same-day utility, but no validated production image or completed hook/score assessment; 96 breaking threshold not established.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "MBC and Muniverse confirm 20:50 KST (05:50 CDMX), worldwide except Japan, KRW 25000; ticket deadline 22:50 KST. Genuine same-day utility, but no validated production image or completed hook/score assessment; 96 breaking threshold not established.",
+      "source_urls": [
+        "https://program.imbc.com/2026gayo",
+        "https://www.youtube.com/watch?v=g4k8aKAZS28",
+        "https://www.youtube.com/channel/UCue-teI3C_cR8JOXdkw9VLQ"
+      ]
+    },
+    {
+      "news_id": "SKZ-HYUNJIN-SHOTARO-MBC-20261231",
+      "artist": "Stray Kids / RIIZE",
+      "headline_ko": "현진 쇼타로 합동 무대",
+      "engine": "VIRAL",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_PRE_EVENT_NO_VELOCITY",
+      "winning_hook": null,
+      "last_checked_at": "2026-12-31T16:00:32+09:00",
+      "mexico_relevance_reason": "MBC confirmed collaboration Dec 22; performance has not aired at run time; no current clip or velocity.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "MBC confirmed collaboration Dec 22; performance has not aired at run time; no current clip or velocity.",
+      "source_urls": [
+        "https://enews.imbc.com/News/RetrieveNewsInfo/528912"
+      ]
+    },
+    {
+      "news_id": "MBC-MUNIVERSE-PROMO-20261225",
+      "artist": "MBC / multiple artists",
+      "headline_ko": "공식 스트리밍 홍보 영상",
+      "engine": "VIRAL",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_FRESHNESS_VELOCITY",
+      "winning_hook": null,
+      "last_checked_at": "2026-12-31T16:00:32+09:00",
+      "mexico_relevance_reason": "Official Dec 25 video outside 48h window; 56029 views and 7 likes are one snapshot, not velocity.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "Official Dec 25 video outside 48h window; 56029 views and 7 likes are one snapshot, not velocity.",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=g4k8aKAZS28"
+      ]
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-30T00:57:19.649Z",
-    "run_type": "RECOVERY_SELECTION",
-    "mexico_date": "2026-12-29",
-    "candidate_count": 3,
-    "total_screened_this_run": 3,
-    "new_candidates_added": 1,
+    "run_at_kst": "2026-12-31T16:00:32+09:00",
+    "run_type": "RECOVERY_RESEARCH",
+    "mexico_date": "2026-12-31",
+    "candidate_count": 4,
+    "total_screened_this_run": 4,
+    "new_candidates_added": 3,
     "candidate_outcomes": [
       {
-        "news_id": "SKZ-SEUNGMIN-VLOG-20261229",
+        "news_id": "MBC-GAYO-MX-LIVE-20261231",
+        "engine": "NEWS",
+        "score": null,
+        "status": "HOLD_ASSET_AND_SCORE_UNVERIFIED",
+        "reason": "MBC and Muniverse confirm 20:50 KST (05:50 CDMX), worldwide except Japan, KRW 25000; ticket deadline 22:50 KST. Genuine same-day utility, but no validated production image or completed hook/score assessment; 96 breaking threshold not established."
+      },
+      {
+        "news_id": "SKZ-HYUNJIN-SHOTARO-MBC-20261231",
         "engine": "VIRAL",
         "score": null,
-        "status": "HOLD_VELOCITY_UNVERIFIED",
-        "reason": "Direct YouTube lookup inaccessible this run; no comparable current views or validated share-worthy clip."
+        "status": "HOLD_PRE_EVENT_NO_VELOCITY",
+        "reason": "MBC confirmed collaboration Dec 22; performance has not aired at run time; no current clip or velocity."
       },
       {
-        "news_id": "SKZ-MUSICBANK-JAPAN-BROADCAST-20261230",
+        "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
         "engine": "NEWS",
         "score": null,
-        "status": "HOLD_MEXICO_ACCESS_UNVERIFIED",
-        "reason": "KBS World Japan confirms Dec 30 20:15 JST and lineup; Mexico access not confirmed; independent guide reports no announced Latin America stream."
+        "status": "HOLD_NO_FRESH_UPDATE",
+        "reason": "HYBE confirms Jan 1 closure and Jan 3 end; existing announcement, no new availability or change verified."
       },
       {
-        "news_id": "BTS-V-BIRTHDAY-20261230",
-        "engine": "NEWS",
+        "news_id": "MBC-MUNIVERSE-PROMO-20261225",
+        "engine": "VIRAL",
         "score": null,
-        "status": "HOLD_NO_NEW_OFFICIAL_CONTENT",
-        "reason": "Official BTS Japan profile confirms birthday Dec 30, but no new official birthday content or Mexico-specific utility validated."
+        "status": "HOLD_FRESHNESS_VELOCITY",
+        "reason": "Official Dec 25 video outside 48h window; 56029 views and 7 likes are one snapshot, not velocity."
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "Direct YouTube lookup inaccessible this run; no comparable current views or validated share-worthy clip. KBS World Japan confirms Dec 30 20:15 JST and lineup; Mexico access not confirmed; independent guide reports no announced Latin America stream. Official BTS Japan profile confirms birthday Dec 30, but no new official birthday content or Mexico-specific utility validated.",
+    "no_render_reason": "MBC and Muniverse confirm 20:50 KST (05:50 CDMX), worldwide except Japan, KRW 25000; ticket deadline 22:50 KST. Genuine same-day utility, but no validated production image or completed hook/score assessment; 96 breaking threshold not established. MBC confirmed collaboration Dec 22; performance has not aired at run time; no current clip or velocity. HYBE confirms Jan 1 closure and Jan 3 end; existing announcement, no new availability or change verified. Official Dec 25 video outside 48h window; 56029 views and 7 likes are one snapshot, not velocity.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Current comparable viral metrics or new official Mexico-relevant content and validated assets required."
+    "blocker": "Validate production assets and full score/hook for time-sensitive NEWS or obtain fresh official performance clip and comparable velocity for VIRAL."
   }
 }
