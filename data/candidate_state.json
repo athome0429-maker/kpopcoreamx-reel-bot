@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
   "mexico_date": "2026-12-31",
-  "last_updated_at": "2026-12-31T21:59:24+09:00",
+  "last_updated_at": "2027-01-01T04:00:05+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "22 KST research; no verified exceptional candidate; prior history preserved.",
+  "selection_note": "04 KST research; no verified time-sensitive candidate; prior candidates preserved.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -679,42 +679,39 @@
     },
     {
       "news_id": "MBC-GAYO-MX-LIVE-20261231",
-      "artist": "Stray Kids / ENHYPEN / TXT",
-      "headline_ko": "MBC 가요대제전 멕시코 생중계",
+      "artist": "MBC / multiple artists",
+      "headline_ko": "가요대제전 시청 안내",
       "engine": "NEWS",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_LIVE_STARTED_ASSET_UNVERIFIED",
+      "status": "HOLD_EVENT_ENDED_NO_NEW_ANNOUNCEMENT",
       "winning_hook": null,
-      "last_checked_at": "2026-12-31T21:59:24+09:00",
-      "mexico_relevance_reason": "MBC official schedule 20:50 KST; already started at check time. Secondary Mexico guide reports ticket deadline 22:50 KST (07:50 CDMX); no new official announcement, validated asset or exceptional score.",
+      "last_checked_at": "2027-01-01T04:00:05+09:00",
+      "mexico_relevance_reason": "Official MBC schedule was Dec 31 20:50 KST; live viewing alert no longer timely; no verified new replay announcement.",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "MBC official schedule 20:50 KST; already started at check time. Secondary Mexico guide reports ticket deadline 22:50 KST (07:50 CDMX); no new official announcement, validated asset or exceptional score.",
+      "source_conflict": "Official MBC schedule was Dec 31 20:50 KST; live viewing alert no longer timely; no verified new replay announcement.",
       "source_urls": [
-        "https://program.imbc.com/2026gayo",
-        "https://www.youtube.com/watch?v=g4k8aKAZS28",
-        "https://www.youtube.com/channel/UCue-teI3C_cR8JOXdkw9VLQ",
-        "https://www.kpopguidebook.com/2026/12/mbc-gayo-daejejeon-2026-horario-mexico.html"
+        "https://program.imbc.com/2026gayo"
       ]
     },
     {
       "news_id": "SKZ-HYUNJIN-SHOTARO-MBC-20261231",
-      "artist": "Stray Kids / RIIZE",
+      "artist": "Stray Kids / Hyunjin / Shotaro",
       "headline_ko": "현진 쇼타로 합동 무대",
       "engine": "VIRAL",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
       "status": "HOLD_NEW_CLIP_UNVERIFIED",
       "winning_hook": null,
-      "last_checked_at": "2026-12-31T21:59:24+09:00",
-      "mexico_relevance_reason": "Official MBCkpop search returned teasers only; actual collaboration clip and current velocity not verified.",
+      "last_checked_at": "2027-01-01T04:00:05+09:00",
+      "mexico_relevance_reason": "Fresh official performance clip and current velocity not found in targeted MBCkpop search; older August clip excluded.",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "Official MBCkpop search returned teasers only; actual collaboration clip and current velocity not verified.",
+      "source_conflict": "Fresh official performance clip and current velocity not found in targeted MBCkpop search; older August clip excluded.",
       "source_urls": [
-        "https://enews.imbc.com/News/RetrieveNewsInfo/528912",
-        "https://program.imbc.com/Info/1006947100000100000?seq=2418"
+        "https://program.imbc.com/2026gayo",
+        "https://www.youtube.com/watch?v=SV5EjNwK1JU"
       ]
     },
     {
@@ -736,45 +733,88 @@
         "https://www.youtube.com/watch?v=bTbpXTCas40",
         "https://www.youtube.com/watch?v=rm8qU90-yxk"
       ]
+    },
+    {
+      "news_id": "TXT-MX-2027-TOUR-RECHECK-20261231",
+      "artist": "TXT",
+      "headline_ko": "2027 멕시코 투어",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_OFFICIAL_UPDATE_UNVERIFIED",
+      "winning_hook": null,
+      "last_checked_at": "2027-01-01T04:00:05+09:00",
+      "mexico_relevance_reason": "Dec 29 secondary reports repeat tour inclusion; no new first-party venue or ticket announcement verified.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "Dec 29 secondary reports repeat tour inclusion; no new first-party venue or ticket announcement verified.",
+      "source_urls": [
+        "https://en-privado.com/musica/conciertos-k-pop-mexico-2027-babymonster-riize-txt/"
+      ]
+    },
+    {
+      "news_id": "SKZ-MX-RUNIT-RECHECK-20261231",
+      "artist": "Stray Kids",
+      "headline_ko": "멕시코 투어 일정 확인",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_NO_NEW_MEXICO_DATE",
+      "winning_hook": null,
+      "last_checked_at": "2027-01-01T04:00:05+09:00",
+      "mexico_relevance_reason": "Ticketmaster Mexico lists no upcoming domestic concerts; no new actionable change.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "Ticketmaster Mexico lists no upcoming domestic concerts; no new actionable change.",
+      "source_urls": [
+        "https://www.ticketmaster.com.mx/stray-kids-boletos/artist/2593788?language=en-mx"
+      ]
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-31T21:59:24+09:00",
+    "run_at_kst": "2027-01-01T04:00:05+09:00",
     "run_type": "RECOVERY_RESEARCH",
     "mexico_date": "2026-12-31",
-    "candidate_count": 3,
-    "total_screened_this_run": 3,
-    "new_candidates_added": 0,
+    "candidate_count": 4,
+    "total_screened_this_run": 4,
+    "new_candidates_added": 2,
     "candidate_outcomes": [
       {
         "news_id": "MBC-GAYO-MX-LIVE-20261231",
         "engine": "NEWS",
-        "status": "HOLD_LIVE_STARTED_ASSET_UNVERIFIED",
-        "reason": "MBC official schedule 20:50 KST; already started at check time. Secondary Mexico guide reports ticket deadline 22:50 KST (07:50 CDMX); no new official announcement, validated asset or exceptional score.",
+        "status": "HOLD_EVENT_ENDED_NO_NEW_ANNOUNCEMENT",
+        "reason": "Official MBC schedule was Dec 31 20:50 KST; live viewing alert no longer timely; no verified new replay announcement.",
         "score": null
       },
       {
         "news_id": "SKZ-HYUNJIN-SHOTARO-MBC-20261231",
         "engine": "VIRAL",
         "status": "HOLD_NEW_CLIP_UNVERIFIED",
-        "reason": "Official MBCkpop search returned teasers only; actual collaboration clip and current velocity not verified.",
+        "reason": "Fresh official performance clip and current velocity not found in targeted MBCkpop search; older August clip excluded.",
         "score": null
       },
       {
-        "news_id": "MBC-MUNIVERSE-PROMO-20261225",
-        "engine": "VIRAL",
-        "status": "HOLD_FRESHNESS_VELOCITY",
-        "reason": "Official MBC teasers dated Dec 22 and 25 outside 48h; no comparable velocity; explicit reuse restriction.",
+        "news_id": "TXT-MX-2027-TOUR-RECHECK-20261231",
+        "engine": "NEWS",
+        "status": "HOLD_OFFICIAL_UPDATE_UNVERIFIED",
+        "reason": "Dec 29 secondary reports repeat tour inclusion; no new first-party venue or ticket announcement verified.",
+        "score": null
+      },
+      {
+        "news_id": "SKZ-MX-RUNIT-RECHECK-20261231",
+        "engine": "NEWS",
+        "status": "HOLD_NO_NEW_MEXICO_DATE",
+        "reason": "Ticketmaster Mexico lists no upcoming domestic concerts; no new actionable change.",
         "score": null
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "MBC official schedule 20:50 KST; already started at check time. Secondary Mexico guide reports ticket deadline 22:50 KST (07:50 CDMX); no new official announcement, validated asset or exceptional score. Official MBCkpop search returned teasers only; actual collaboration clip and current velocity not verified. Official MBC teasers dated Dec 22 and 25 outside 48h; no comparable velocity; explicit reuse restriction.",
+    "no_render_reason": "Official MBC schedule was Dec 31 20:50 KST; live viewing alert no longer timely; no verified new replay announcement. Fresh official performance clip and current velocity not found in targeted MBCkpop search; older August clip excluded. Dec 29 secondary reports repeat tour inclusion; no new first-party venue or ticket announcement verified. Ticketmaster Mexico lists no upcoming domestic concerts; no new actionable change.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Fresh official performance clip, current velocity, Mexico share rationale and validated production assets; no new Mexico concert announcement found."
+    "blocker": "Fresh official performance clip and current velocity, Mexico share/follow rationale and validated assets; no new first-party Mexico tour update."
   }
 }
