@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
   "mexico_date": "2026-12-31",
-  "last_updated_at": "2026-12-31T16:00:32+09:00",
+  "last_updated_at": "2026-12-31T21:59:24+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "16 KST research; no exceptional candidate fully validated. Prior missing runs not reconstructed.",
+  "selection_note": "22 KST research; no verified exceptional candidate; prior history preserved.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -684,17 +684,18 @@
       "engine": "NEWS",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_ASSET_AND_SCORE_UNVERIFIED",
+      "status": "HOLD_LIVE_STARTED_ASSET_UNVERIFIED",
       "winning_hook": null,
-      "last_checked_at": "2026-12-31T16:00:32+09:00",
-      "mexico_relevance_reason": "MBC and Muniverse confirm 20:50 KST (05:50 CDMX), worldwide except Japan, KRW 25000; ticket deadline 22:50 KST. Genuine same-day utility, but no validated production image or completed hook/score assessment; 96 breaking threshold not established.",
+      "last_checked_at": "2026-12-31T21:59:24+09:00",
+      "mexico_relevance_reason": "MBC official schedule 20:50 KST; already started at check time. Secondary Mexico guide reports ticket deadline 22:50 KST (07:50 CDMX); no new official announcement, validated asset or exceptional score.",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "MBC and Muniverse confirm 20:50 KST (05:50 CDMX), worldwide except Japan, KRW 25000; ticket deadline 22:50 KST. Genuine same-day utility, but no validated production image or completed hook/score assessment; 96 breaking threshold not established.",
+      "source_conflict": "MBC official schedule 20:50 KST; already started at check time. Secondary Mexico guide reports ticket deadline 22:50 KST (07:50 CDMX); no new official announcement, validated asset or exceptional score.",
       "source_urls": [
         "https://program.imbc.com/2026gayo",
         "https://www.youtube.com/watch?v=g4k8aKAZS28",
-        "https://www.youtube.com/channel/UCue-teI3C_cR8JOXdkw9VLQ"
+        "https://www.youtube.com/channel/UCue-teI3C_cR8JOXdkw9VLQ",
+        "https://www.kpopguidebook.com/2026/12/mbc-gayo-daejejeon-2026-horario-mexico.html"
       ]
     },
     {
@@ -704,15 +705,16 @@
       "engine": "VIRAL",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_PRE_EVENT_NO_VELOCITY",
+      "status": "HOLD_NEW_CLIP_UNVERIFIED",
       "winning_hook": null,
-      "last_checked_at": "2026-12-31T16:00:32+09:00",
-      "mexico_relevance_reason": "MBC confirmed collaboration Dec 22; performance has not aired at run time; no current clip or velocity.",
+      "last_checked_at": "2026-12-31T21:59:24+09:00",
+      "mexico_relevance_reason": "Official MBCkpop search returned teasers only; actual collaboration clip and current velocity not verified.",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "MBC confirmed collaboration Dec 22; performance has not aired at run time; no current clip or velocity.",
+      "source_conflict": "Official MBCkpop search returned teasers only; actual collaboration clip and current velocity not verified.",
       "source_urls": [
-        "https://enews.imbc.com/News/RetrieveNewsInfo/528912"
+        "https://enews.imbc.com/News/RetrieveNewsInfo/528912",
+        "https://program.imbc.com/Info/1006947100000100000?seq=2418"
       ]
     },
     {
@@ -724,60 +726,55 @@
       "score_type": "UNSCORED_GATE_FAILURE",
       "status": "HOLD_FRESHNESS_VELOCITY",
       "winning_hook": null,
-      "last_checked_at": "2026-12-31T16:00:32+09:00",
-      "mexico_relevance_reason": "Official Dec 25 video outside 48h window; 56029 views and 7 likes are one snapshot, not velocity.",
+      "last_checked_at": "2026-12-31T21:59:24+09:00",
+      "mexico_relevance_reason": "Official MBC teasers dated Dec 22 and 25 outside 48h; no comparable velocity; explicit reuse restriction.",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "Official Dec 25 video outside 48h window; 56029 views and 7 likes are one snapshot, not velocity.",
+      "source_conflict": "Official MBC teasers dated Dec 22 and 25 outside 48h; no comparable velocity; explicit reuse restriction.",
       "source_urls": [
-        "https://www.youtube.com/watch?v=g4k8aKAZS28"
+        "https://www.youtube.com/watch?v=g4k8aKAZS28",
+        "https://www.youtube.com/watch?v=bTbpXTCas40",
+        "https://www.youtube.com/watch?v=rm8qU90-yxk"
       ]
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2026-12-31T16:00:32+09:00",
+    "run_at_kst": "2026-12-31T21:59:24+09:00",
     "run_type": "RECOVERY_RESEARCH",
     "mexico_date": "2026-12-31",
-    "candidate_count": 4,
-    "total_screened_this_run": 4,
-    "new_candidates_added": 3,
+    "candidate_count": 3,
+    "total_screened_this_run": 3,
+    "new_candidates_added": 0,
     "candidate_outcomes": [
       {
         "news_id": "MBC-GAYO-MX-LIVE-20261231",
         "engine": "NEWS",
-        "score": null,
-        "status": "HOLD_ASSET_AND_SCORE_UNVERIFIED",
-        "reason": "MBC and Muniverse confirm 20:50 KST (05:50 CDMX), worldwide except Japan, KRW 25000; ticket deadline 22:50 KST. Genuine same-day utility, but no validated production image or completed hook/score assessment; 96 breaking threshold not established."
+        "status": "HOLD_LIVE_STARTED_ASSET_UNVERIFIED",
+        "reason": "MBC official schedule 20:50 KST; already started at check time. Secondary Mexico guide reports ticket deadline 22:50 KST (07:50 CDMX); no new official announcement, validated asset or exceptional score.",
+        "score": null
       },
       {
         "news_id": "SKZ-HYUNJIN-SHOTARO-MBC-20261231",
         "engine": "VIRAL",
-        "score": null,
-        "status": "HOLD_PRE_EVENT_NO_VELOCITY",
-        "reason": "MBC confirmed collaboration Dec 22; performance has not aired at run time; no current clip or velocity."
-      },
-      {
-        "news_id": "HYBE-HOLIDAY-HOUSE-CDMX-20261218",
-        "engine": "NEWS",
-        "score": null,
-        "status": "HOLD_NO_FRESH_UPDATE",
-        "reason": "HYBE confirms Jan 1 closure and Jan 3 end; existing announcement, no new availability or change verified."
+        "status": "HOLD_NEW_CLIP_UNVERIFIED",
+        "reason": "Official MBCkpop search returned teasers only; actual collaboration clip and current velocity not verified.",
+        "score": null
       },
       {
         "news_id": "MBC-MUNIVERSE-PROMO-20261225",
         "engine": "VIRAL",
-        "score": null,
         "status": "HOLD_FRESHNESS_VELOCITY",
-        "reason": "Official Dec 25 video outside 48h window; 56029 views and 7 likes are one snapshot, not velocity."
+        "reason": "Official MBC teasers dated Dec 22 and 25 outside 48h; no comparable velocity; explicit reuse restriction.",
+        "score": null
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "MBC and Muniverse confirm 20:50 KST (05:50 CDMX), worldwide except Japan, KRW 25000; ticket deadline 22:50 KST. Genuine same-day utility, but no validated production image or completed hook/score assessment; 96 breaking threshold not established. MBC confirmed collaboration Dec 22; performance has not aired at run time; no current clip or velocity. HYBE confirms Jan 1 closure and Jan 3 end; existing announcement, no new availability or change verified. Official Dec 25 video outside 48h window; 56029 views and 7 likes are one snapshot, not velocity.",
+    "no_render_reason": "MBC official schedule 20:50 KST; already started at check time. Secondary Mexico guide reports ticket deadline 22:50 KST (07:50 CDMX); no new official announcement, validated asset or exceptional score. Official MBCkpop search returned teasers only; actual collaboration clip and current velocity not verified. Official MBC teasers dated Dec 22 and 25 outside 48h; no comparable velocity; explicit reuse restriction.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Validate production assets and full score/hook for time-sensitive NEWS or obtain fresh official performance clip and comparable velocity for VIRAL."
+    "blocker": "Fresh official performance clip, current velocity, Mexico share rationale and validated production assets; no new Mexico concert announcement found."
   }
 }
