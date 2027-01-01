@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
   "mexico_date": "2026-12-31",
-  "last_updated_at": "2027-01-01T04:00:05+09:00",
+  "last_updated_at": "2027-01-01T10:03:12+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "04 KST research; no verified time-sensitive candidate; prior candidates preserved.",
+  "selection_note": "10 KST final selection; no candidate clears mandatory gates; prior candidates preserved.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -680,38 +680,38 @@
     {
       "news_id": "MBC-GAYO-MX-LIVE-20261231",
       "artist": "MBC / multiple artists",
-      "headline_ko": "가요대제전 시청 안내",
+      "headline_ko": "가요대제전 다시보기",
       "engine": "NEWS",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_EVENT_ENDED_NO_NEW_ANNOUNCEMENT",
+      "status": "HOLD_MEXICO_ACCESS_UNVERIFIED",
       "winning_hook": null,
-      "last_checked_at": "2027-01-01T04:00:05+09:00",
-      "mexico_relevance_reason": "Official MBC schedule was Dec 31 20:50 KST; live viewing alert no longer timely; no verified new replay announcement.",
+      "last_checked_at": "2027-01-01T10:03:12+09:00",
+      "mexico_relevance_reason": "Official replay episodes listed, but Mexico access and new actionable local information unverified.",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "Official MBC schedule was Dec 31 20:50 KST; live viewing alert no longer timely; no verified new replay announcement.",
+      "source_conflict": "Official replay episodes listed, but Mexico access and new actionable local information unverified.",
       "source_urls": [
-        "https://program.imbc.com/2026gayo"
+        "https://t.co/4lvFT0thrq"
       ]
     },
     {
       "news_id": "SKZ-HYUNJIN-SHOTARO-MBC-20261231",
-      "artist": "Stray Kids / Hyunjin / Shotaro",
-      "headline_ko": "현진 쇼타로 합동 무대",
+      "artist": "Stray Kids / RIIZE",
+      "headline_ko": "현진 × 쇼타로 SMACK TALK",
       "engine": "VIRAL",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_NEW_CLIP_UNVERIFIED",
+      "status": "HOLD_VELOCITY_REUSE",
       "winning_hook": null,
-      "last_checked_at": "2027-01-01T04:00:05+09:00",
-      "mexico_relevance_reason": "Fresh official performance clip and current velocity not found in targeted MBCkpop search; older August clip excluded.",
+      "last_checked_at": "2027-01-01T10:03:12+09:00",
+      "mexico_relevance_reason": "Fresh MBC performance found via broadcaster syndication; listing shows zero plays and explicit reuse restriction; no verified viral velocity or authorized source.",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "Fresh official performance clip and current velocity not found in targeted MBCkpop search; older August clip excluded.",
+      "source_conflict": "Fresh MBC performance found via broadcaster syndication; listing shows zero plays and explicit reuse restriction; no verified viral velocity or authorized source.",
       "source_urls": [
-        "https://program.imbc.com/2026gayo",
-        "https://www.youtube.com/watch?v=SV5EjNwK1JU"
+        "https://voda.donga.com/3/all/39/6522034/1",
+        "https://enews.imbc.com/News/ViewAmp/528912"
       ]
     },
     {
@@ -741,15 +741,15 @@
       "engine": "NEWS",
       "estimated_score": null,
       "score_type": "UNSCORED_GATE_FAILURE",
-      "status": "HOLD_OFFICIAL_UPDATE_UNVERIFIED",
+      "status": "HOLD_NO_NEW_OFFICIAL_UPDATE",
       "winning_hook": null,
-      "last_checked_at": "2027-01-01T04:00:05+09:00",
-      "mexico_relevance_reason": "Dec 29 secondary reports repeat tour inclusion; no new first-party venue or ticket announcement verified.",
+      "last_checked_at": "2027-01-01T10:03:12+09:00",
+      "mexico_relevance_reason": "Mexico date reported previously; no new first-party venue, price or sale announcement found.",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "Dec 29 secondary reports repeat tour inclusion; no new first-party venue or ticket announcement verified.",
+      "source_conflict": "Mexico date reported previously; no new first-party venue, price or sale announcement found.",
       "source_urls": [
-        "https://en-privado.com/musica/conciertos-k-pop-mexico-2027-babymonster-riize-txt/"
+        "https://kpoca.mx/mundo-k-pop/txt-en-mexico-2027-steal-the-wind/"
       ]
     },
     {
@@ -769,52 +769,71 @@
       "source_urls": [
         "https://www.ticketmaster.com.mx/stray-kids-boletos/artist/2593788?language=en-mx"
       ]
+    },
+    {
+      "news_id": "BTS-NEWYEAR-GREETING-20270101",
+      "artist": "BTS",
+      "headline_ko": "2027 완전체 새해 인사",
+      "engine": "VIRAL",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_VELOCITY_ASSET_FOLLOW",
+      "winning_hook": null,
+      "last_checked_at": "2027-01-01T10:03:12+09:00",
+      "mexico_relevance_reason": "Official BANGTANTV search snapshot 463157 views/122279 likes; midnight KST release reported by Newsis. Mexico New Year timing is relevant, but no comparable timestamped velocity, authorized clip or strong continuing follow rationale verified.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "Official BANGTANTV search snapshot 463157 views/122279 likes; midnight KST release reported by Newsis. Mexico New Year timing is relevant, but no comparable timestamped velocity, authorized clip or strong continuing follow rationale verified.",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=4VRF7MLHWFs",
+        "https://www.newsis.com/ent/list/?cid=10600&page=0&scid=10604"
+      ]
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2027-01-01T04:00:05+09:00",
-    "run_type": "RECOVERY_RESEARCH",
+    "run_at_kst": "2027-01-01T10:03:12+09:00",
+    "run_type": "RECOVERY_FINAL_SELECTION",
     "mexico_date": "2026-12-31",
     "candidate_count": 4,
     "total_screened_this_run": 4,
-    "new_candidates_added": 2,
+    "new_candidates_added": 1,
     "candidate_outcomes": [
       {
-        "news_id": "MBC-GAYO-MX-LIVE-20261231",
-        "engine": "NEWS",
-        "status": "HOLD_EVENT_ENDED_NO_NEW_ANNOUNCEMENT",
-        "reason": "Official MBC schedule was Dec 31 20:50 KST; live viewing alert no longer timely; no verified new replay announcement.",
+        "news_id": "BTS-NEWYEAR-GREETING-20270101",
+        "engine": "VIRAL",
+        "status": "HOLD_VELOCITY_ASSET_FOLLOW",
+        "reason": "Official BANGTANTV search snapshot 463157 views/122279 likes; midnight KST release reported by Newsis. Mexico New Year timing is relevant, but no comparable timestamped velocity, authorized clip or strong continuing follow rationale verified.",
         "score": null
       },
       {
         "news_id": "SKZ-HYUNJIN-SHOTARO-MBC-20261231",
         "engine": "VIRAL",
-        "status": "HOLD_NEW_CLIP_UNVERIFIED",
-        "reason": "Fresh official performance clip and current velocity not found in targeted MBCkpop search; older August clip excluded.",
+        "status": "HOLD_VELOCITY_REUSE",
+        "reason": "Fresh MBC performance found via broadcaster syndication; listing shows zero plays and explicit reuse restriction; no verified viral velocity or authorized source.",
+        "score": null
+      },
+      {
+        "news_id": "MBC-GAYO-MX-LIVE-20261231",
+        "engine": "NEWS",
+        "status": "HOLD_MEXICO_ACCESS_UNVERIFIED",
+        "reason": "Official replay episodes listed, but Mexico access and new actionable local information unverified.",
         "score": null
       },
       {
         "news_id": "TXT-MX-2027-TOUR-RECHECK-20261231",
         "engine": "NEWS",
-        "status": "HOLD_OFFICIAL_UPDATE_UNVERIFIED",
-        "reason": "Dec 29 secondary reports repeat tour inclusion; no new first-party venue or ticket announcement verified.",
-        "score": null
-      },
-      {
-        "news_id": "SKZ-MX-RUNIT-RECHECK-20261231",
-        "engine": "NEWS",
-        "status": "HOLD_NO_NEW_MEXICO_DATE",
-        "reason": "Ticketmaster Mexico lists no upcoming domestic concerts; no new actionable change.",
+        "status": "HOLD_NO_NEW_OFFICIAL_UPDATE",
+        "reason": "Mexico date reported previously; no new first-party venue, price or sale announcement found.",
         "score": null
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "Official MBC schedule was Dec 31 20:50 KST; live viewing alert no longer timely; no verified new replay announcement. Fresh official performance clip and current velocity not found in targeted MBCkpop search; older August clip excluded. Dec 29 secondary reports repeat tour inclusion; no new first-party venue or ticket announcement verified. Ticketmaster Mexico lists no upcoming domestic concerts; no new actionable change.",
+    "no_render_reason": "Official BANGTANTV search snapshot 463157 views/122279 likes; midnight KST release reported by Newsis. Mexico New Year timing is relevant, but no comparable timestamped velocity, authorized clip or strong continuing follow rationale verified. Fresh MBC performance found via broadcaster syndication; listing shows zero plays and explicit reuse restriction; no verified viral velocity or authorized source. Official replay episodes listed, but Mexico access and new actionable local information unverified. Mexico date reported previously; no new first-party venue, price or sale announcement found.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Fresh official performance clip and current velocity, Mexico share/follow rationale and validated assets; no new first-party Mexico tour update."
+    "blocker": "BTS: comparable velocity, authorized source assets and follow rationale; MBC: reuse restriction and velocity; Mexico replay access or new tour announcement."
   }
 }
