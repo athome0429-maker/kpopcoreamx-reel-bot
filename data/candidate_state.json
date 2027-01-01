@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2-recovery",
   "mexico_date": "2027-01-01",
-  "last_updated_at": "2027-01-01T22:01:37+09:00",
+  "last_updated_at": "2027-01-02T04:00:04+09:00",
   "daily_render_limit_reached": false,
   "daily_render_news_id": null,
   "performance_rule_active": "Viral Test #1 is the only verified valid Viral test in performance_history: skip 32.2%, watch ratio 0.80, direct shares 0, follows 1. Do not change engine weights until 3 valid Viral results. Instagram post status after 2026-09-17 is not independently confirmed; Recovery Mode is active based on last recorded post, not a live Instagram verification.",
-  "selection_note": "22 KST research; no qualified time-sensitive candidate; prior candidates preserved. Previous 16 KST write absent in fetched state; not reconstructed.",
+  "selection_note": "04 KST research; new STEP OUT candidate prioritized for 10 KST asset and scoring review; no verified urgent candidate. Prior records preserved.",
   "candidates": [
     {
       "news_id": "SUHO-CDMX-FANCON-DEC22-23-20261008",
@@ -782,56 +782,146 @@
       "score_type": "UNSCORED_GATE_FAILURE",
       "status": "HOLD_CONFLICTING_VELOCITY_ASSET_FOLLOW",
       "winning_hook": null,
-      "last_checked_at": "2027-01-01T22:01:37+09:00",
-      "mexico_relevance_reason": "Official BANGTANTV search snapshot 463157 views/122279 likes; midnight KST release reported by Newsis. Mexico New Year timing is relevant, but no comparable timestamped velocity, authorized clip or strong continuing follow rationale verified.",
+      "last_checked_at": "2027-01-02T04:00:04+09:00",
+      "mexico_relevance_reason": "Official indexed count unchanged 463157/122279; Sentiment reports 1988538 views, TopTube365 2471120, incompatible collection times; no comparable velocity or validated clip.",
       "share_reason": "Not fully validated",
       "follow_reason": "Not fully validated",
-      "source_conflict": "Official BANGTANTV indexed snapshot remains 463157 views/122279 likes. Third-party RankTube reports 1.87M at 16:37, TopTube365 reports 2173034 at 13:10; incompatible snapshots prevent reliable velocity calculation. Mexico New Year relevance exists but authorized clip and continuing follow rationale not verified.",
+      "source_conflict": "Official indexed count unchanged 463157/122279; Sentiment reports 1988538 views, TopTube365 2471120, incompatible collection times; no comparable velocity or validated clip.",
       "source_urls": [
         "https://www.youtube.com/watch?v=4VRF7MLHWFs",
         "https://www.newsis.com/ent/list/?cid=10600&page=0&scid=10604",
         "https://ranktube.co.kr/video/4VRF7MLHWFs",
-        "https://www.toptube365.com/youtube/channel.php?id=628&tab=latest"
+        "https://www.toptube365.com/youtube/channel.php?id=628&tab=latest",
+        "https://withsentiment.com/youtube/channel/UCLkAepWjdylmXSltofFvsYQ",
+        "https://toptube365.com/youtube/channel.php?id=628"
+      ]
+    },
+    {
+      "news_id": "SKZ-STEP-OUT-2027-20270101",
+      "artist": "Stray Kids",
+      "headline_ko": "2027 활동 계획 및 앨범 3장 예고",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_ASSET_MEXICO_TIMING",
+      "winning_hook": null,
+      "last_checked_at": "2027-01-02T04:00:04+09:00",
+      "mexico_relevance_reason": "Official video indexed 1053075 views/193235 likes, Spanish subtitles; SBS reports three albums including Lee Know KNOW Jan 19. Strong follow-up potential for Mexican STAY but no Mexico-specific announcement, validated still or urgent reason to render before 10 KST.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Album schedule follow-up potential; Mexico-specific utility not confirmed",
+      "source_conflict": "Official video indexed 1053075 views/193235 likes, Spanish subtitles; SBS reports three albums including Lee Know KNOW Jan 19. Strong follow-up potential for Mexican STAY but no Mexico-specific announcement, validated still or urgent reason to render before 10 KST.",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=At47fE_R3jY",
+        "https://news.sbs.co.kr/amp/news.amp?news_id=N1008919467"
+      ]
+    },
+    {
+      "news_id": "ENHYPEN-NEWYEAR-20270101",
+      "artist": "ENHYPEN",
+      "headline_ko": "2027 새해 인사",
+      "engine": "VIRAL",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_VELOCITY_ASSET_FOLLOW",
+      "winning_hook": null,
+      "last_checked_at": "2027-01-02T04:00:04+09:00",
+      "mexico_relevance_reason": "Official indexed 20295 views/8701 likes; no comparable velocity, validated asset or specific Mexico follow value.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "Official indexed 20295 views/8701 likes; no comparable velocity, validated asset or specific Mexico follow value.",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=klsdbCRRSp4"
+      ]
+    },
+    {
+      "news_id": "SKZ-SEOUL-SPECIAL-DAY1-20270101",
+      "artist": "Stray Kids",
+      "headline_ko": "서울 공연 첫날 공식 영상",
+      "engine": "VIRAL",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_VELOCITY_ASSET_MEXICO",
+      "winning_hook": null,
+      "last_checked_at": "2027-01-02T04:00:04+09:00",
+      "mexico_relevance_reason": "Official indexed 23344 views/13786 likes; no comparable velocity or validated usable clip, Mexico bridge weak.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "Official indexed 23344 views/13786 likes; no comparable velocity or validated usable clip, Mexico bridge weak.",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=VqoJa-fLlyw"
+      ]
+    },
+    {
+      "news_id": "MX-CONCERT-ROUNDUP-20270101",
+      "artist": "TXT / BABYMONSTER / RIIZE",
+      "headline_ko": "2027 멕시코 공연 일정 정리",
+      "engine": "NEWS",
+      "estimated_score": null,
+      "score_type": "UNSCORED_GATE_FAILURE",
+      "status": "HOLD_NO_NEW_OFFICIAL_UPDATE",
+      "winning_hook": null,
+      "last_checked_at": "2027-01-02T04:00:04+09:00",
+      "mexico_relevance_reason": "Infobae Jan 1 repeats dates; Ticketmaster confirms BABYMONSTER March 11 but no new sale announcement or new TXT venue confirmed.",
+      "share_reason": "Not fully validated",
+      "follow_reason": "Not fully validated",
+      "source_conflict": "Infobae Jan 1 repeats dates; Ticketmaster confirms BABYMONSTER March 11 but no new sale announcement or new TXT venue confirmed.",
+      "source_urls": [
+        "https://www.infobae.com/mexico/2027/01/01/mexico-se-prepara-para-recibir-mas-k-pop-en-2027-fecha-y-detalles-de-los-conciertos-confirmados/",
+        "https://www.ticketmaster.com.mx/browse/k-pop-catid-839/music-rid-10001/all-of-mexico-dma-801"
       ]
     }
   ],
   "last_run_report": {
-    "run_at_kst": "2027-01-01T22:01:37+09:00",
+    "run_at_kst": "2027-01-02T04:00:04+09:00",
     "run_type": "RECOVERY_RESEARCH",
     "mexico_date": "2027-01-01",
-    "candidate_count": 3,
-    "total_screened_this_run": 3,
-    "new_candidates_added": 0,
+    "candidate_count": 5,
+    "total_screened_this_run": 5,
+    "new_candidates_added": 4,
     "candidate_outcomes": [
+      {
+        "news_id": "SKZ-STEP-OUT-2027-20270101",
+        "engine": "NEWS",
+        "status": "HOLD_ASSET_MEXICO_TIMING",
+        "reason": "Official video indexed 1053075 views/193235 likes, Spanish subtitles; SBS reports three albums including Lee Know KNOW Jan 19. Strong follow-up potential for Mexican STAY but no Mexico-specific announcement, validated still or urgent reason to render before 10 KST.",
+        "score": null
+      },
       {
         "news_id": "BTS-NEWYEAR-GREETING-20270101",
         "engine": "VIRAL",
         "status": "HOLD_CONFLICTING_VELOCITY_ASSET_FOLLOW",
-        "reason": "Official BANGTANTV indexed snapshot remains 463157 views/122279 likes. Third-party RankTube reports 1.87M at 16:37, TopTube365 reports 2173034 at 13:10; incompatible snapshots prevent reliable velocity calculation. Mexico New Year relevance exists but authorized clip and continuing follow rationale not verified.",
+        "reason": "Official indexed count unchanged 463157/122279; Sentiment reports 1988538 views, TopTube365 2471120, incompatible collection times; no comparable velocity or validated clip.",
         "score": null
       },
       {
-        "news_id": "SKZ-HYUNJIN-SHOTARO-MBC-20261231",
+        "news_id": "ENHYPEN-NEWYEAR-20270101",
         "engine": "VIRAL",
-        "status": "HOLD_VELOCITY_REUSE",
-        "reason": "MBC syndicated performance dated Dec 31 lists zero plays and explicit reuse restriction; no verified velocity or usable asset.",
+        "status": "HOLD_VELOCITY_ASSET_FOLLOW",
+        "reason": "Official indexed 20295 views/8701 likes; no comparable velocity, validated asset or specific Mexico follow value.",
         "score": null
       },
       {
-        "news_id": "TXT-MX-2027-TOUR-RECHECK-20261231",
+        "news_id": "SKZ-SEOUL-SPECIAL-DAY1-20270101",
+        "engine": "VIRAL",
+        "status": "HOLD_VELOCITY_ASSET_MEXICO",
+        "reason": "Official indexed 23344 views/13786 likes; no comparable velocity or validated usable clip, Mexico bridge weak.",
+        "score": null
+      },
+      {
+        "news_id": "MX-CONCERT-ROUNDUP-20270101",
         "engine": "NEWS",
         "status": "HOLD_NO_NEW_OFFICIAL_UPDATE",
-        "reason": "Current Mexico concert listings repeat previously reported date; no new first-party venue or ticket announcement verified.",
+        "reason": "Infobae Jan 1 repeats dates; Ticketmaster confirms BABYMONSTER March 11 but no new sale announcement or new TXT venue confirmed.",
         "score": null
       }
     ],
     "winning_candidate": null,
     "render_decision": "NO_RENDER_QUALITY_GATE",
-    "no_render_reason": "Official BANGTANTV indexed snapshot remains 463157 views/122279 likes. Third-party RankTube reports 1.87M at 16:37, TopTube365 reports 2173034 at 13:10; incompatible snapshots prevent reliable velocity calculation. Mexico New Year relevance exists but authorized clip and continuing follow rationale not verified. MBC syndicated performance dated Dec 31 lists zero plays and explicit reuse restriction; no verified velocity or usable asset. Current Mexico concert listings repeat previously reported date; no new first-party venue or ticket announcement verified.",
+    "no_render_reason": "Official video indexed 1053075 views/193235 likes, Spanish subtitles; SBS reports three albums including Lee Know KNOW Jan 19. Strong follow-up potential for Mexican STAY but no Mexico-specific announcement, validated still or urgent reason to render before 10 KST. Official indexed count unchanged 463157/122279; Sentiment reports 1988538 views, TopTube365 2471120, incompatible collection times; no comparable velocity or validated clip. Official indexed 20295 views/8701 likes; no comparable velocity, validated asset or specific Mexico follow value. Official indexed 23344 views/13786 likes; no comparable velocity or validated usable clip, Mexico bridge weak. Infobae Jan 1 repeats dates; Ticketmaster confirms BABYMONSTER March 11 but no new sale announcement or new TXT venue confirmed.",
     "github_render_request_write": "NOT_ATTEMPTED_QUALITY_GATE",
     "github_render_history_write": "NOT_ATTEMPTED_NO_VERIFIED_NEW_ARTIFACT",
     "render_result": "NO_NEW_RENDER",
     "instagram_auto_post": false,
-    "blocker": "Comparable timestamped official velocity, usable source assets and Mexico-specific follow value; no new actionable Mexico announcement."
+    "blocker": "STEP OUT official release details, validated production still and Mexico follow rationale; comparable official viral velocity."
   }
 }
